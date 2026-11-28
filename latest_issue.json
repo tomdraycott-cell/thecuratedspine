@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HRK51DS9",
-            "title": "Death Orbit",
-            "author": "Frank Urena",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81rbl0uUwdL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Death-Orbit-Frank-Urena-ebook/dp/B0HRK51DS9/ref=zg_bs_g_158591011_d_sccl_4/133-6560309-2913769",
-            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
+            "asin": "B0HNFBKKCC",
+            "title": "ZADA 5 A Quest For Vengeance and Power",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91Fzv+-U1nL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/ZADA-5-Quest-Vengeance-Power-ebook/dp/B0HNFBKKCC/ref=zg_bs_g_158591011_d_sccl_5/130-0653674-7835703",
+            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0HMCY7CYB",
-            "title": "12 Nights of Christmas: Holiday Love Stories",
-            "author": "Mercedes De Kooke",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91XFfikSdbL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/12-Nights-Christmas-Holiday-Stories-ebook/dp/B0HMCY7CYB/ref=zg_bs_g_157056011_d_sccl_12/133-6560309-2913769",
-            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
+            "asin": "B083J1WLQ1",
+            "title": "Villains, Villainy & Villainpunk: Monstrous Microfictions",
+            "author": "Jeff Mach",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91eUFuEzKgL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Villains-Villainy-Villainpunk-Monstrous-Microfictions-ebook/dp/B083J1WLQ1/ref=zg_bs_g_157056011_d_sccl_12/130-0653674-7835703",
+            "hook": "Step into another era with today's top-trending historical read.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0H578TQBF",
-            "title": "The Ghost of Christmas Hearts: A Sweet & Cozy Holiday Fantasy Romance (Spirits in Waiting Book 3)",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81wyeNJtmtL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Ghost-Christmas-Hearts-Holiday-Fantasy-ebook/dp/B0H578TQBF/ref=zg_bs_g_157028011_d_sccl_1/133-6560309-2913769",
-            "hook": "A resonant, character-driven novel making waves on the charts today.",
+            "asin": "B0H4RQZFWW",
+            "title": "Twisting Fates (Specialist Crime Squad Book 1)",
+            "author": "S. John Davies",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81r79rN0LIL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Twisting-Fates-Specialist-Crime-Squad-ebook/dp/B0H4RQZFWW/ref=zg_bs_g_157028011_d_sccl_3/130-0653674-7835703",
+            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B081LKQ49T",
-            "title": "Christmas with Dr. Darling: A Clean Friends to Lovers Romance (Best Friends to Forever)",
-            "author": "Barbara Lohr",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81uM1bQfggL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Christmas-Dr-Darling-Friends-Romance-ebook/dp/B081LKQ49T/ref=zg_bs_g_158566011_d_sccl_2/133-6560309-2913769",
-            "hook": "Sparks fly in this chart-topping romance pick.",
+            "asin": "B0912HD61C",
+            "title": "Catching Sam: Book 2 of 5: The MacDonald Brothers",
+            "author": "Emily Matthews",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91RU4ay81eL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Catching-Sam-Book-MacDonald-Brothers-ebook/dp/B0912HD61C/ref=zg_bs_g_158566011_d_sccl_3/130-0653674-7835703",
+            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
             "genre": "Romance"
         }
     ]
