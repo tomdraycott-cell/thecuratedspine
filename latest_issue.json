@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HK3L3D56",
-            "title": "LOCAL: The Two Next Door (IONA VENN IMPOSSIBLE-CRIME THRILLERS Book 2)",
-            "author": "Zoe Birdwhistle",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81aR6-L7TsL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/LOCAL-Next-Door-IMPOSSIBLE-CRIME-THRILLERS-ebook/dp/B0HK3L3D56/ref=zg_bs_g_158591011_d_sccl_3/142-1046911-5054904",
-            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
+            "asin": "B0HR1Z618H",
+            "title": "The Digital Moloch: A Tale of Artificial Evil",
+            "author": "Frederic Hartemann",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81eKIEYxBFL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Digital-Moloch-Tale-Artificial-Evil-ebook/dp/B0HR1Z618H/ref=zg_bs_g_158591011_d_sccl_5/138-0119160-7419260",
+            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0H7QRY62M",
-            "title": "50 Masterpieces you have to read before you die vol: 1",
-            "author": "Louisa May Alcott",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71l5Jt1YKnL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Masterpieces-you-have-read-before-ebook/dp/B0H7QRY62M/ref=zg_bs_g_157056011_d_sccl_12/142-1046911-5054904",
-            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
+            "asin": "B0HSC572PF",
+            "title": "The Thousand and One Nights: The Unabridged Edition \u2014 Volume 1 of 5 (Galland's Arabian Nights)",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71rc+U90GZL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Thousand-One-Nights-Unabridged-Gallands-ebook/dp/B0HSC572PF/ref=zg_bs_g_157056011_d_sccl_15/138-0119160-7419260",
+            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0HGGH7DHB",
-            "title": "Deadly Relic: A small-town Texas crime thriller about a priceless Alamo relic and a killer determined to possess it. (The Adam Cash mystery series Book 6)",
-            "author": "Jeff Kerr",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81Cb14P3-BL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Deadly-Relic-small-town-priceless-determined-ebook/dp/B0HGGH7DHB/ref=zg_bs_g_157028011_d_sccl_1/142-1046911-5054904",
-            "hook": "A resonant, character-driven novel making waves on the charts today.",
+            "asin": "B07VMH5J7J",
+            "title": "The Rock Hole (Texas Red River Mysteries Book 1)",
+            "author": "Reavis Z. Wortham",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91lYWH+drnL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Rock-Hole-Texas-River-Mysteries-ebook/dp/B07VMH5J7J/ref=zg_bs_g_157028011_d_sccl_5/138-0119160-7419260",
+            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0DK9RSNCQ",
-            "title": "Unruly Obsession: A Fake Dating, Bodyguard, Dark Mafia Romance (Insidious Obsession Book 3)",
-            "author": "Kia Carrington-Russell",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/813DFWx9nZL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Unruly-Obsession-Bodyguard-Romance-Insidious-ebook/dp/B0DK9RSNCQ/ref=zg_bs_g_158566011_d_sccl_4/142-1046911-5054904",
-            "hook": "Sparks fly in this chart-topping romance pick.",
+            "asin": "B0FH37R7TY",
+            "title": "Princess of Pride: Enemies-to-lovers, modern-day Gilded Age, arranged marriage with a hint of darkness and a Beauty and the Beast twist. (Cruel Legacies Book 2)",
+            "author": "Tara Gallina",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/810Lkr8BPVL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Princess-Pride-Enemies-lovers-modern-day-ebook/dp/B0FH37R7TY/ref=zg_bs_g_158566011_d_sccl_5/138-0119160-7419260",
+            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
     ]
