@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HNFBKKCC",
-            "title": "ZADA 5 A Quest For Vengeance and Power",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91Fzv+-U1nL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/ZADA-5-Quest-Vengeance-Power-ebook/dp/B0HNFBKKCC/ref=zg_bs_g_158591011_d_sccl_5/130-0653674-7835703",
-            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
+            "asin": "B0HK3L3D56",
+            "title": "LOCAL: The Two Next Door (IONA VENN IMPOSSIBLE-CRIME THRILLERS Book 2)",
+            "author": "Zoe Birdwhistle",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81aR6-L7TsL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/LOCAL-Next-Door-IMPOSSIBLE-CRIME-THRILLERS-ebook/dp/B0HK3L3D56/ref=zg_bs_g_158591011_d_sccl_3/142-1046911-5054904",
+            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B083J1WLQ1",
-            "title": "Villains, Villainy & Villainpunk: Monstrous Microfictions",
-            "author": "Jeff Mach",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91eUFuEzKgL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Villains-Villainy-Villainpunk-Monstrous-Microfictions-ebook/dp/B083J1WLQ1/ref=zg_bs_g_157056011_d_sccl_12/130-0653674-7835703",
-            "hook": "Step into another era with today's top-trending historical read.",
+            "asin": "B0H7QRY62M",
+            "title": "50 Masterpieces you have to read before you die vol: 1",
+            "author": "Louisa May Alcott",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71l5Jt1YKnL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Masterpieces-you-have-read-before-ebook/dp/B0H7QRY62M/ref=zg_bs_g_157056011_d_sccl_12/142-1046911-5054904",
+            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0H4RQZFWW",
-            "title": "Twisting Fates (Specialist Crime Squad Book 1)",
-            "author": "S. John Davies",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81r79rN0LIL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Twisting-Fates-Specialist-Crime-Squad-ebook/dp/B0H4RQZFWW/ref=zg_bs_g_157028011_d_sccl_3/130-0653674-7835703",
-            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
+            "asin": "B0HGGH7DHB",
+            "title": "Deadly Relic: A small-town Texas crime thriller about a priceless Alamo relic and a killer determined to possess it. (The Adam Cash mystery series Book 6)",
+            "author": "Jeff Kerr",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81Cb14P3-BL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Deadly-Relic-small-town-priceless-determined-ebook/dp/B0HGGH7DHB/ref=zg_bs_g_157028011_d_sccl_1/142-1046911-5054904",
+            "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0912HD61C",
-            "title": "Catching Sam: Book 2 of 5: The MacDonald Brothers",
-            "author": "Emily Matthews",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91RU4ay81eL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Catching-Sam-Book-MacDonald-Brothers-ebook/dp/B0912HD61C/ref=zg_bs_g_158566011_d_sccl_3/130-0653674-7835703",
-            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
+            "asin": "B0DK9RSNCQ",
+            "title": "Unruly Obsession: A Fake Dating, Bodyguard, Dark Mafia Romance (Insidious Obsession Book 3)",
+            "author": "Kia Carrington-Russell",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/813DFWx9nZL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Unruly-Obsession-Bodyguard-Romance-Insidious-ebook/dp/B0DK9RSNCQ/ref=zg_bs_g_158566011_d_sccl_4/142-1046911-5054904",
+            "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
     ]
