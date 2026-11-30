@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HR1Z618H",
-            "title": "The Digital Moloch: A Tale of Artificial Evil",
-            "author": "Frederic Hartemann",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81eKIEYxBFL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Digital-Moloch-Tale-Artificial-Evil-ebook/dp/B0HR1Z618H/ref=zg_bs_g_158591011_d_sccl_5/138-0119160-7419260",
-            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
+            "asin": "B0HR7493M8",
+            "title": "No Warning No Way Out: An EMP Post Apocalypse Prepper Survival Thriller Boxset",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81zt2dWJcwL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/No-Warning-Way-Out-Apocalypse-ebook/dp/B0HR7493M8/ref=zg_bs_g_158591011_d_sccl_1/143-4217526-4378242",
+            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0HSC572PF",
-            "title": "The Thousand and One Nights: The Unabridged Edition \u2014 Volume 1 of 5 (Galland's Arabian Nights)",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71rc+U90GZL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Thousand-One-Nights-Unabridged-Gallands-ebook/dp/B0HSC572PF/ref=zg_bs_g_157056011_d_sccl_15/138-0119160-7419260",
-            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
+            "asin": "B0C2ZR1RFD",
+            "title": "No Trespassing: A Horror Novel in Five Tales (Park Closes at Dusk Book 2)",
+            "author": "D.W. Nathan",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91NUoT3ocEL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/No-Trespassing-Horror-Novel-Closes-ebook/dp/B0C2ZR1RFD/ref=zg_bs_g_157056011_d_sccl_14/143-4217526-4378242",
+            "hook": "Step into another era with today's top-trending historical read.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B07VMH5J7J",
-            "title": "The Rock Hole (Texas Red River Mysteries Book 1)",
-            "author": "Reavis Z. Wortham",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91lYWH+drnL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Rock-Hole-Texas-River-Mysteries-ebook/dp/B07VMH5J7J/ref=zg_bs_g_157028011_d_sccl_5/138-0119160-7419260",
-            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
+            "asin": "B09K81X9NY",
+            "title": "Starlight at Moonglow (The Moonglow Christmas Series Book 7)",
+            "author": "Deborah Garner",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81jT76wBQoL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Starlight-Moonglow-Christmas-Book-ebook/dp/B09K81X9NY/ref=zg_bs_g_157028011_d_sccl_1/143-4217526-4378242",
+            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0FH37R7TY",
-            "title": "Princess of Pride: Enemies-to-lovers, modern-day Gilded Age, arranged marriage with a hint of darkness and a Beauty and the Beast twist. (Cruel Legacies Book 2)",
-            "author": "Tara Gallina",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/810Lkr8BPVL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Princess-Pride-Enemies-lovers-modern-day-ebook/dp/B0FH37R7TY/ref=zg_bs_g_158566011_d_sccl_5/138-0119160-7419260",
-            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
+            "asin": "B0FHBKM8W7",
+            "title": "Planes, Reins, and Automobiles: A Grumpy Sunshine Road Trip Romcom (Catching Feelings Book 2)",
+            "author": "Kate Watson",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71EFSQscZtL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Planes-Reins-Automobiles-Sunshine-Catching-ebook/dp/B0FHBKM8W7/ref=zg_bs_g_158566011_d_sccl_1/143-4217526-4378242",
+            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
             "genre": "Romance"
         }
     ]
