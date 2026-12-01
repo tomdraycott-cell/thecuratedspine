@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HR7493M8",
-            "title": "No Warning No Way Out: An EMP Post Apocalypse Prepper Survival Thriller Boxset",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81zt2dWJcwL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/No-Warning-Way-Out-Apocalypse-ebook/dp/B0HR7493M8/ref=zg_bs_g_158591011_d_sccl_1/143-4217526-4378242",
-            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
+            "asin": "B0CZ99LT29",
+            "title": "Generations: A Science Fiction Mystery Thriller",
+            "author": "Noam Josephides",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81H+WbA-VNL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Generations-Science-Fiction-Mystery-Thriller-ebook/dp/B0CZ99LT29/ref=zg_bs_g_158591011_d_sccl_1/138-1933403-7225444",
+            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0C2ZR1RFD",
-            "title": "No Trespassing: A Horror Novel in Five Tales (Park Closes at Dusk Book 2)",
-            "author": "D.W. Nathan",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91NUoT3ocEL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/No-Trespassing-Horror-Novel-Closes-ebook/dp/B0C2ZR1RFD/ref=zg_bs_g_157056011_d_sccl_14/143-4217526-4378242",
-            "hook": "Step into another era with today's top-trending historical read.",
+            "asin": "B0HKG79ZJ8",
+            "title": "The Best Parts of the Iliad & the Odyssey (Annotated)",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81wofyjuVmL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Best-Parts-Iliad-Odyssey-Annotated-ebook/dp/B0HKG79ZJ8/ref=zg_bs_g_157056011_d_sccl_1/138-1933403-7225444",
+            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B09K81X9NY",
-            "title": "Starlight at Moonglow (The Moonglow Christmas Series Book 7)",
-            "author": "Deborah Garner",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81jT76wBQoL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Starlight-Moonglow-Christmas-Book-ebook/dp/B09K81X9NY/ref=zg_bs_g_157028011_d_sccl_1/143-4217526-4378242",
-            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
+            "asin": "B09F1PM72C",
+            "title": "Only Rage (A Sadie Price FBI Suspense Thriller\u2014Book 2)",
+            "author": "Rylie Dark",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/719MIcY4MHL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Only-Sadie-Price-Suspense-Thriller-Book-ebook/dp/B09F1PM72C/ref=zg_bs_g_157028011_d_sccl_1/138-1933403-7225444",
+            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0FHBKM8W7",
-            "title": "Planes, Reins, and Automobiles: A Grumpy Sunshine Road Trip Romcom (Catching Feelings Book 2)",
-            "author": "Kate Watson",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71EFSQscZtL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Planes-Reins-Automobiles-Sunshine-Catching-ebook/dp/B0FHBKM8W7/ref=zg_bs_g_158566011_d_sccl_1/143-4217526-4378242",
-            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
+            "asin": "B08JKSG9JF",
+            "title": "The Girl is Not For Christmas: A Christmas Regency Romance Novel",
+            "author": "Emma V Leech",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81XRifEd6vL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Girl-Not-Christmas-Regency-Romance-ebook/dp/B08JKSG9JF/ref=zg_bs_g_158566011_d_sccl_2/138-1933403-7225444",
+            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
     ]
