@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B0CZ99LT29",
-            "title": "Generations: A Science Fiction Mystery Thriller",
-            "author": "Noam Josephides",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81H+WbA-VNL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Generations-Science-Fiction-Mystery-Thriller-ebook/dp/B0CZ99LT29/ref=zg_bs_g_158591011_d_sccl_1/138-1933403-7225444",
+            "asin": "B01F7S9OYW",
+            "title": "The Henry Gallant Saga - Books 1-4",
+            "author": "H. Peter Alesso",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81Xxm+fvZLL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Henry-Gallant-Saga-Books-1-4-ebook/dp/B01F7S9OYW/ref=zg_bs_g_158591011_d_sccl_1/139-6381480-7166045",
             "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0HKG79ZJ8",
-            "title": "The Best Parts of the Iliad & the Odyssey (Annotated)",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81wofyjuVmL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Best-Parts-Iliad-Odyssey-Annotated-ebook/dp/B0HKG79ZJ8/ref=zg_bs_g_157056011_d_sccl_1/138-1933403-7225444",
+            "asin": "B0CLVTL54J",
+            "title": "Christmas with Sophie Sayers: Festive Tales from Wendlebury Barrow",
+            "author": "Debbie Young",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81I2Ojbm3GL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Christmas-Sophie-Sayers-Festive-Wendlebury-ebook/dp/B0CLVTL54J/ref=zg_bs_g_157056011_d_sccl_1/139-6381480-7166045",
             "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B09F1PM72C",
-            "title": "Only Rage (A Sadie Price FBI Suspense Thriller\u2014Book 2)",
-            "author": "Rylie Dark",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/719MIcY4MHL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Only-Sadie-Price-Suspense-Thriller-Book-ebook/dp/B09F1PM72C/ref=zg_bs_g_157028011_d_sccl_1/138-1933403-7225444",
+            "asin": "B0FT3PDD4G",
+            "title": "The Hero I Can't Resist: A Small Town, Brother's Best Friend Romance (The Brodys of Whiskey Run Book 1)",
+            "author": "Hope Ford",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81rfwuzYTOL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Hero-Cant-Resist-Brothers-Romance-ebook/dp/B0FT3PDD4G/ref=zg_bs_g_157028011_d_sccl_1/139-6381480-7166045",
             "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B08JKSG9JF",
-            "title": "The Girl is Not For Christmas: A Christmas Regency Romance Novel",
-            "author": "Emma V Leech",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81XRifEd6vL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Girl-Not-Christmas-Regency-Romance-ebook/dp/B08JKSG9JF/ref=zg_bs_g_158566011_d_sccl_2/138-1933403-7225444",
+            "asin": "B0GPP9S53J",
+            "title": "Practically Perfect: A Spicy Friends-to-Lovers Romance (Unexpected Love)",
+            "author": "Stephanie Riley",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81RuCuNN9CL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Practically-Perfect-Unexpected-Love-Book-ebook/dp/B0GPP9S53J/ref=zg_bs_g_158566011_d_sccl_2/139-6381480-7166045",
             "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
