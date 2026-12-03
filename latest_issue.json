@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B01F7S9OYW",
-            "title": "The Henry Gallant Saga - Books 1-4",
-            "author": "H. Peter Alesso",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81Xxm+fvZLL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Henry-Gallant-Saga-Books-1-4-ebook/dp/B01F7S9OYW/ref=zg_bs_g_158591011_d_sccl_1/139-6381480-7166045",
-            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
+            "asin": "B0F9YV8BH6",
+            "title": "The Pilot (The Last Horizon Book 4)",
+            "author": "Will Wight",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81oAGftGtSL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Pilot-Last-Horizon-Book-ebook/dp/B0F9YV8BH6/ref=zg_bs_g_158591011_d_sccl_2/139-3436777-0183940",
+            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0CLVTL54J",
-            "title": "Christmas with Sophie Sayers: Festive Tales from Wendlebury Barrow",
-            "author": "Debbie Young",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81I2Ojbm3GL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Christmas-Sophie-Sayers-Festive-Wendlebury-ebook/dp/B0CLVTL54J/ref=zg_bs_g_157056011_d_sccl_1/139-6381480-7166045",
-            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
+            "asin": "B0CLKZJQ5X",
+            "title": "Collected Christmas Horror Shorts III (Collected Horror Shorts Book 5)",
+            "author": "Lex H. Jones",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/810lxKsbqbL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Collected-Christmas-Horror-Shorts-Book-ebook/dp/B0CLKZJQ5X/ref=zg_bs_g_157056011_d_sccl_2/139-3436777-0183940",
+            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0FT3PDD4G",
-            "title": "The Hero I Can't Resist: A Small Town, Brother's Best Friend Romance (The Brodys of Whiskey Run Book 1)",
-            "author": "Hope Ford",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81rfwuzYTOL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Hero-Cant-Resist-Brothers-Romance-ebook/dp/B0FT3PDD4G/ref=zg_bs_g_157028011_d_sccl_1/139-6381480-7166045",
-            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
+            "asin": "B07Y5NRSQW",
+            "title": "Holiday Terminal: (A Second Chance Secret Baby Billionaire Holiday Romance) (The Warren Family Holidays Book 1)",
+            "author": "Gwyn McNamee",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/819sPyBqObL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Holiday-Terminal-Second-Billionaire-Romance-ebook/dp/B07Y5NRSQW/ref=zg_bs_g_157028011_d_sccl_1/139-3436777-0183940",
+            "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0GPP9S53J",
-            "title": "Practically Perfect: A Spicy Friends-to-Lovers Romance (Unexpected Love)",
-            "author": "Stephanie Riley",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81RuCuNN9CL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Practically-Perfect-Unexpected-Love-Book-ebook/dp/B0GPP9S53J/ref=zg_bs_g_158566011_d_sccl_2/139-6381480-7166045",
-            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
+            "asin": "B0DKB3NBZ8",
+            "title": "Buried Secrets: A Standalone Enemies-to-Lovers Texas Romantic Suspense (Deadly Secrets Texas Trilogy Book 3)",
+            "author": "Denise Diana Huddle",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81Iksd1lDpL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Buried-Secrets-Standalone-Enemies-Lovers-ebook/dp/B0DKB3NBZ8/ref=zg_bs_g_158566011_d_sccl_3/139-3436777-0183940",
+            "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
     ]
