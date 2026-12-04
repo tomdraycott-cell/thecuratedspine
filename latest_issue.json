@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B0HTM35H1V",
-            "title": "The First Winter Alone: An EMP Post Apocalypse Prepper Survival Thriller",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81B9-YsMAKL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/First-Winter-Alone-Apocalypse-Survival-ebook/dp/B0HTM35H1V/ref=zg_bs_g_158591011_d_sccl_1/130-0077649-4760366",
+            "asin": "B0D45W6FWN",
+            "title": "The Knight (The Last Horizon Book 3)",
+            "author": "Will Wight",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81mGREOjxDL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Knight-Last-Horizon-Book-ebook/dp/B0D45W6FWN/ref=zg_bs_g_158591011_d_sccl_3/134-3383663-0998220",
             "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0CP1L56HJ",
-            "title": "Silent Fright: A collection of chilling Christmas short stories (Christmas Horror Collections)",
+            "asin": "B0G27K9VC3",
+            "title": "Tech The Halls: Twisty Christmas tales of tech horror (Christmas Horror Collections)",
             "author": "Lex Young",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71x9HuDmWiL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Silent-Fright-collection-chilling-Christmas-ebook/dp/B0CP1L56HJ/ref=zg_bs_g_157056011_d_sccl_2/130-0077649-4760366",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71HEBMoVPTL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Tech-Halls-Twisty-Christmas-Collections-ebook/dp/B0G27K9VC3/ref=zg_bs_g_157056011_d_sccl_2/134-3383663-0998220",
             "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0H2WRJDTJ",
-            "title": "House of Twisted Shadows (Wild Cornwall)",
-            "author": "J.H. Mann",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/8111vZu0UcL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/House-Twisted-Shadows-Wild-Cornwall-ebook/dp/B0H2WRJDTJ/ref=zg_bs_g_157028011_d_sccl_1/130-0077649-4760366",
+            "asin": "B0CP34LN28",
+            "title": "Bond Street Bachelor (The Rakes of Rotten Row Book 5)",
+            "author": "Annabelle Anders",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81bWwYHjlAL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Bond-Street-Bachelor-Rakes-Rotten-ebook/dp/B0CP34LN28/ref=zg_bs_g_157028011_d_sccl_3/134-3383663-0998220",
             "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0H6C84G58",
-            "title": "Montana Escape: A Small-Town Western Romance Set at a Luxury Resort (Ember Summit Resort Romances Book 1)",
-            "author": "L.C. Reagan",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/619AiuQ0NEL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Montana-Escape-Small-Town-Western-Romances-ebook/dp/B0H6C84G58/ref=zg_bs_g_158566011_d_sccl_1/130-0077649-4760366",
+            "asin": "B0FJGR7XHL",
+            "title": "The Middle Ground of Moreno Court: A Sweet Small-Town Romantic Comedy (Hidden Springs Book 2)",
+            "author": "Amy Martinsen",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81XVwKZ3QqL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Middle-Ground-Moreno-Court-Small-Town-ebook/dp/B0FJGR7XHL/ref=zg_bs_g_158566011_d_sccl_5/134-3383663-0998220",
             "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
