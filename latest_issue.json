@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0F9YV8BH6",
-            "title": "The Pilot (The Last Horizon Book 4)",
-            "author": "Will Wight",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81oAGftGtSL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Pilot-Last-Horizon-Book-ebook/dp/B0F9YV8BH6/ref=zg_bs_g_158591011_d_sccl_2/139-3436777-0183940",
-            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
+            "asin": "B0HTM35H1V",
+            "title": "The First Winter Alone: An EMP Post Apocalypse Prepper Survival Thriller",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81B9-YsMAKL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/First-Winter-Alone-Apocalypse-Survival-ebook/dp/B0HTM35H1V/ref=zg_bs_g_158591011_d_sccl_1/130-0077649-4760366",
+            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0CLKZJQ5X",
-            "title": "Collected Christmas Horror Shorts III (Collected Horror Shorts Book 5)",
-            "author": "Lex H. Jones",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/810lxKsbqbL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Collected-Christmas-Horror-Shorts-Book-ebook/dp/B0CLKZJQ5X/ref=zg_bs_g_157056011_d_sccl_2/139-3436777-0183940",
-            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
+            "asin": "B0CP1L56HJ",
+            "title": "Silent Fright: A collection of chilling Christmas short stories (Christmas Horror Collections)",
+            "author": "Lex Young",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71x9HuDmWiL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Silent-Fright-collection-chilling-Christmas-ebook/dp/B0CP1L56HJ/ref=zg_bs_g_157056011_d_sccl_2/130-0077649-4760366",
+            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B07Y5NRSQW",
-            "title": "Holiday Terminal: (A Second Chance Secret Baby Billionaire Holiday Romance) (The Warren Family Holidays Book 1)",
-            "author": "Gwyn McNamee",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/819sPyBqObL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Holiday-Terminal-Second-Billionaire-Romance-ebook/dp/B07Y5NRSQW/ref=zg_bs_g_157028011_d_sccl_1/139-3436777-0183940",
-            "hook": "A resonant, character-driven novel making waves on the charts today.",
+            "asin": "B0H2WRJDTJ",
+            "title": "House of Twisted Shadows (Wild Cornwall)",
+            "author": "J.H. Mann",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/8111vZu0UcL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/House-Twisted-Shadows-Wild-Cornwall-ebook/dp/B0H2WRJDTJ/ref=zg_bs_g_157028011_d_sccl_1/130-0077649-4760366",
+            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0DKB3NBZ8",
-            "title": "Buried Secrets: A Standalone Enemies-to-Lovers Texas Romantic Suspense (Deadly Secrets Texas Trilogy Book 3)",
-            "author": "Denise Diana Huddle",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81Iksd1lDpL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Buried-Secrets-Standalone-Enemies-Lovers-ebook/dp/B0DKB3NBZ8/ref=zg_bs_g_158566011_d_sccl_3/139-3436777-0183940",
-            "hook": "Sparks fly in this chart-topping romance pick.",
+            "asin": "B0H6C84G58",
+            "title": "Montana Escape: A Small-Town Western Romance Set at a Luxury Resort (Ember Summit Resort Romances Book 1)",
+            "author": "L.C. Reagan",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/619AiuQ0NEL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Montana-Escape-Small-Town-Western-Romances-ebook/dp/B0H6C84G58/ref=zg_bs_g_158566011_d_sccl_1/130-0077649-4760366",
+            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
     ]
