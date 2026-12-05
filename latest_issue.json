@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0D45W6FWN",
-            "title": "The Knight (The Last Horizon Book 3)",
-            "author": "Will Wight",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81mGREOjxDL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Knight-Last-Horizon-Book-ebook/dp/B0D45W6FWN/ref=zg_bs_g_158591011_d_sccl_3/134-3383663-0998220",
-            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
+            "asin": "B0DW7CGM5X",
+            "title": "Starbreaker: Volume 1",
+            "author": "Luke Chmilenko",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81QklQXI3uL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Starbreaker-1-Luke-Chmilenko-ebook/dp/B0DW7CGM5X/ref=zg_bs_g_158591011_d_sccl_1/140-6990161-2903616",
+            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0G27K9VC3",
-            "title": "Tech The Halls: Twisty Christmas tales of tech horror (Christmas Horror Collections)",
+            "asin": "B0DNR8W2P5",
+            "title": "Festive Fears: Thrilling & chilling Christmas short stories (Christmas Horror Collections)",
             "author": "Lex Young",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71HEBMoVPTL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Tech-Halls-Twisty-Christmas-Collections-ebook/dp/B0G27K9VC3/ref=zg_bs_g_157056011_d_sccl_2/134-3383663-0998220",
-            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/819YWtaSO4L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Festive-Fears-Thrilling-Christmas-Collections-ebook/dp/B0DNR8W2P5/ref=zg_bs_g_157056011_d_sccl_4/140-6990161-2903616",
+            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0CP34LN28",
-            "title": "Bond Street Bachelor (The Rakes of Rotten Row Book 5)",
-            "author": "Annabelle Anders",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81bWwYHjlAL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Bond-Street-Bachelor-Rakes-Rotten-ebook/dp/B0CP34LN28/ref=zg_bs_g_157028011_d_sccl_3/134-3383663-0998220",
-            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
+            "asin": "B0FTKCNWJ7",
+            "title": "Naughty and Nice (Brutal Vows #6): A Marriage of Convenience Cartel Romance",
+            "author": "Aleatha Romig",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71qISL0ULcL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Naughty-Nice-Brutal-Holiday-Novella-ebook/dp/B0FTKCNWJ7/ref=zg_bs_g_157028011_d_sccl_1/140-6990161-2903616",
+            "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0FJGR7XHL",
-            "title": "The Middle Ground of Moreno Court: A Sweet Small-Town Romantic Comedy (Hidden Springs Book 2)",
-            "author": "Amy Martinsen",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81XVwKZ3QqL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Middle-Ground-Moreno-Court-Small-Town-ebook/dp/B0FJGR7XHL/ref=zg_bs_g_158566011_d_sccl_5/134-3383663-0998220",
-            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
+            "asin": "B0GTL5X1SQ",
+            "title": "Something Beautiful: Rockstar Romance (Pacific Grove Series Book 2)",
+            "author": "Charity Jackson",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81yitsQh0fL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Something-Beautiful-Rockstar-Romance-Pacific-ebook/dp/B0GTL5X1SQ/ref=zg_bs_g_158566011_d_sccl_2/140-6990161-2903616",
+            "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
     ]
