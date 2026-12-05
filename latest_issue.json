@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0DW7CGM5X",
-            "title": "Starbreaker: Volume 1",
-            "author": "Luke Chmilenko",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81QklQXI3uL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Starbreaker-1-Luke-Chmilenko-ebook/dp/B0DW7CGM5X/ref=zg_bs_g_158591011_d_sccl_1/140-6990161-2903616",
-            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
+            "asin": "B0BGYZ59WM",
+            "title": "Cul-De-Sac (Behind the Wall Book 1)",
+            "author": "P.S. Power",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81uHYILup0L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Cul-Sac-Hides-Behind-Walls-ebook/dp/B0BGYZ59WM/ref=zg_bs_g_158591011_d_sccl_2/130-7420433-2005939",
+            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0DNR8W2P5",
-            "title": "Festive Fears: Thrilling & chilling Christmas short stories (Christmas Horror Collections)",
-            "author": "Lex Young",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/819YWtaSO4L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Festive-Fears-Thrilling-Christmas-Collections-ebook/dp/B0DNR8W2P5/ref=zg_bs_g_157056011_d_sccl_4/140-6990161-2903616",
-            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
+            "asin": "B0H6XLZG4J",
+            "title": "Poetry In Fall: Teacher Resource with Over 100 Poems, Vocabulary, Hands-on Activities, and Writing Lessons. (Poetry In Seasons)",
+            "author": "Christine Owens",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81G6cIK7trL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Poetry-Fall-Vocabulary-Hands-Activities-ebook/dp/B0H6XLZG4J/ref=zg_bs_g_157056011_d_sccl_6/130-7420433-2005939",
+            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0FTKCNWJ7",
-            "title": "Naughty and Nice (Brutal Vows #6): A Marriage of Convenience Cartel Romance",
-            "author": "Aleatha Romig",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71qISL0ULcL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Naughty-Nice-Brutal-Holiday-Novella-ebook/dp/B0FTKCNWJ7/ref=zg_bs_g_157028011_d_sccl_1/140-6990161-2903616",
-            "hook": "A resonant, character-driven novel making waves on the charts today.",
+            "asin": "B0H96M6ZGB",
+            "title": "Benchland: A Novel",
+            "author": "Horatio R Potter",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/813Ryuz3BsL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Benchland-Novel-Horatio-R-Potter-ebook/dp/B0H96M6ZGB/ref=zg_bs_g_157028011_d_sccl_3/130-7420433-2005939",
+            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0GTL5X1SQ",
-            "title": "Something Beautiful: Rockstar Romance (Pacific Grove Series Book 2)",
-            "author": "Charity Jackson",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81yitsQh0fL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Something-Beautiful-Rockstar-Romance-Pacific-ebook/dp/B0GTL5X1SQ/ref=zg_bs_g_158566011_d_sccl_2/140-6990161-2903616",
-            "hook": "Sparks fly in this chart-topping romance pick.",
+            "asin": "B0BJ1K3WR8",
+            "title": "A Holiday Engagement (Christmas Courtships Book 1)",
+            "author": "M.A. Nichols",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81z3OYg1nEL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Holiday-Engagement-M-Nichols-ebook/dp/B0BJ1K3WR8/ref=zg_bs_g_158566011_d_sccl_4/130-7420433-2005939",
+            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
     ]
