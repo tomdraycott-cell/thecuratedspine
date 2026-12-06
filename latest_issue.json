@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B0BGYZ59WM",
-            "title": "Cul-De-Sac (Behind the Wall Book 1)",
-            "author": "P.S. Power",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81uHYILup0L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Cul-Sac-Hides-Behind-Walls-ebook/dp/B0BGYZ59WM/ref=zg_bs_g_158591011_d_sccl_2/130-7420433-2005939",
+            "asin": "B07FB5GC35",
+            "title": "The Ghoul Archipelago",
+            "author": "Stephen Kozeniewski",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/918C4RhdL8L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Ghoul-Archipelago-Stephen-Kozeniewski-ebook/dp/B07FB5GC35/ref=zg_bs_g_158591011_d_sccl_3/132-0126981-8753475",
             "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0H6XLZG4J",
-            "title": "Poetry In Fall: Teacher Resource with Over 100 Poems, Vocabulary, Hands-on Activities, and Writing Lessons. (Poetry In Seasons)",
-            "author": "Christine Owens",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81G6cIK7trL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Poetry-Fall-Vocabulary-Hands-Activities-ebook/dp/B0H6XLZG4J/ref=zg_bs_g_157056011_d_sccl_6/130-7420433-2005939",
+            "asin": "B0H1L9RXR5",
+            "title": "Souls Wrapped In Velvet: A series of short stories inspired by the songs of Sade",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/616IgpD7XuL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Souls-Wrapped-Velvet-stories-inspired-ebook/dp/B0H1L9RXR5/ref=zg_bs_g_157056011_d_sccl_5/132-0126981-8753475",
             "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0H96M6ZGB",
-            "title": "Benchland: A Novel",
-            "author": "Horatio R Potter",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/813Ryuz3BsL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Benchland-Novel-Horatio-R-Potter-ebook/dp/B0H96M6ZGB/ref=zg_bs_g_157028011_d_sccl_3/130-7420433-2005939",
+            "asin": "B0FH5SQD7X",
+            "title": "Just My Merry Luck: A Festive Romantic Comedy Novella",
+            "author": "Jamie Lee Fry",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71mnuV5-X+L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Just-My-Merry-Luck-Romantic-ebook/dp/B0FH5SQD7X/ref=zg_bs_g_157028011_d_sccl_3/132-0126981-8753475",
             "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0BJ1K3WR8",
-            "title": "A Holiday Engagement (Christmas Courtships Book 1)",
-            "author": "M.A. Nichols",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81z3OYg1nEL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Holiday-Engagement-M-Nichols-ebook/dp/B0BJ1K3WR8/ref=zg_bs_g_158566011_d_sccl_4/130-7420433-2005939",
+            "asin": "B0HSC4WSQJ",
+            "title": "The Control Variable",
+            "author": "Lia Arden",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71qHhX2Z8oL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Control-Variable-Lia-Arden-ebook/dp/B0HSC4WSQJ/ref=zg_bs_g_158566011_d_sccl_4/132-0126981-8753475",
             "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
