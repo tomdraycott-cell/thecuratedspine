@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B07FB5GC35",
-            "title": "The Ghoul Archipelago",
-            "author": "Stephen Kozeniewski",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/918C4RhdL8L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Ghoul-Archipelago-Stephen-Kozeniewski-ebook/dp/B07FB5GC35/ref=zg_bs_g_158591011_d_sccl_3/132-0126981-8753475",
+            "asin": "B0C3Z8JJQX",
+            "title": "Hear, O Earth! (A Prayer for Earthrise Book 1)",
+            "author": "Daniel Arenson",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91mok9qv97L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Hear-Earth-Prayer-Earthrise-Book-ebook/dp/B0C3Z8JJQX/ref=zg_bs_g_158591011_d_sccl_4/142-4806974-8700705",
             "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0H1L9RXR5",
-            "title": "Souls Wrapped In Velvet: A series of short stories inspired by the songs of Sade",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/616IgpD7XuL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Souls-Wrapped-Velvet-stories-inspired-ebook/dp/B0H1L9RXR5/ref=zg_bs_g_157056011_d_sccl_5/132-0126981-8753475",
+            "asin": "B0FVNMJL4V",
+            "title": "Yule Horror",
+            "author": "Jonas Lejon",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81HD-TuEpSL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Yule-Horror-Jonas-Lejon-ebook/dp/B0FVNMJL4V/ref=zg_bs_g_157056011_d_sccl_16/142-4806974-8700705",
             "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0FH5SQD7X",
-            "title": "Just My Merry Luck: A Festive Romantic Comedy Novella",
-            "author": "Jamie Lee Fry",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71mnuV5-X+L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Just-My-Merry-Luck-Romantic-ebook/dp/B0FH5SQD7X/ref=zg_bs_g_157028011_d_sccl_3/132-0126981-8753475",
+            "asin": "B0GZXK97Y1",
+            "title": "Send Me Love: A College Hockey Romance",
+            "author": "Kat Dawson",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71IOlgxmikL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Send-Me-Love-College-Romance-ebook/dp/B0GZXK97Y1/ref=zg_bs_g_157028011_d_sccl_4/142-4806974-8700705",
             "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0HSC4WSQJ",
-            "title": "The Control Variable",
-            "author": "Lia Arden",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71qHhX2Z8oL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Control-Variable-Lia-Arden-ebook/dp/B0HSC4WSQJ/ref=zg_bs_g_158566011_d_sccl_4/132-0126981-8753475",
+            "asin": "B0H7QG3LT8",
+            "title": "Secrets of Bloodhaven Cove: A Vampire Romantasy (Bloodhaven Cove Series Book 1)",
+            "author": "Jade Christy",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/918UcZojVpL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Secrets-Bloodhaven-Cove-Vampire-Romantasy-ebook/dp/B0H7QG3LT8/ref=zg_bs_g_158566011_d_sccl_6/142-4806974-8700705",
             "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
