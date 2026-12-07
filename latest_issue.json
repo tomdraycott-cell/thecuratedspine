@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0C3Z8JJQX",
-            "title": "Hear, O Earth! (A Prayer for Earthrise Book 1)",
-            "author": "Daniel Arenson",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91mok9qv97L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Hear-Earth-Prayer-Earthrise-Book-ebook/dp/B0C3Z8JJQX/ref=zg_bs_g_158591011_d_sccl_4/142-4806974-8700705",
-            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
+            "asin": "B0HTZWWFF4",
+            "title": "The Last Warning: An EMP Post Apocalypse Prepper Survival Thriller Boxset",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/813diX-CalL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/dp/B0HTZWWFF4/ref=zg_bs_g_158591011_d_sccl_1/130-8160758-9580038",
+            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0FVNMJL4V",
-            "title": "Yule Horror",
-            "author": "Jonas Lejon",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81HD-TuEpSL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Yule-Horror-Jonas-Lejon-ebook/dp/B0FVNMJL4V/ref=zg_bs_g_157056011_d_sccl_16/142-4806974-8700705",
-            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
+            "asin": "B0GSSG8DH2",
+            "title": "Anne of Green Gables: The Original Series (Annotated): Six Novels \u2014 From Green Gables to the Great War | With Critical Essay ",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81mhwM1ojYL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Anne-Green-Gables-Annotated-Biography-ebook/dp/B0GSSG8DH2/ref=zg_bs_g_157056011_d_sccl_14/130-8160758-9580038",
+            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0GZXK97Y1",
-            "title": "Send Me Love: A College Hockey Romance",
-            "author": "Kat Dawson",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71IOlgxmikL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Send-Me-Love-College-Romance-ebook/dp/B0GZXK97Y1/ref=zg_bs_g_157028011_d_sccl_4/142-4806974-8700705",
-            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
+            "asin": "B0D54PDV4R",
+            "title": "White Gold: An E.J. Kane Mystery",
+            "author": "Micheal E. Jimerson",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/819nIAOrQNL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/White-Gold-J-Kane-Mystery-ebook/dp/B0D54PDV4R/ref=zg_bs_g_157028011_d_sccl_1/130-8160758-9580038",
+            "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0H7QG3LT8",
-            "title": "Secrets of Bloodhaven Cove: A Vampire Romantasy (Bloodhaven Cove Series Book 1)",
-            "author": "Jade Christy",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/918UcZojVpL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Secrets-Bloodhaven-Cove-Vampire-Romantasy-ebook/dp/B0H7QG3LT8/ref=zg_bs_g_158566011_d_sccl_6/142-4806974-8700705",
-            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
+            "asin": "B0HHMX4S2Y",
+            "title": "A Reason to Stay : An Amish and Mennonite Christian Romance (The Quilt Shop on Hertzler Road Book 1)",
+            "author": "Elise Meadows",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81fnniRvzmL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Reason-Stay-Mennonite-Christian-Hertzler-ebook/dp/B0HHMX4S2Y/ref=zg_bs_g_158566011_d_sccl_3/130-8160758-9580038",
+            "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
     ]
