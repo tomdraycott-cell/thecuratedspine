@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HTZWWFF4",
-            "title": "The Last Warning: An EMP Post Apocalypse Prepper Survival Thriller Boxset",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/813diX-CalL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/dp/B0HTZWWFF4/ref=zg_bs_g_158591011_d_sccl_1/130-8160758-9580038",
-            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
+            "asin": "B0DKVHY2K5",
+            "title": "Pilgrims",
+            "author": "M. R. Leonard",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81pCKflRdSL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Pilgrims-M-R-Leonard-ebook/dp/B0DKVHY2K5/ref=zg_bs_g_158591011_d_sccl_1/130-9771723-7943566",
+            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0GSSG8DH2",
-            "title": "Anne of Green Gables: The Original Series (Annotated): Six Novels \u2014 From Green Gables to the Great War | With Critical Essay ",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81mhwM1ojYL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Anne-Green-Gables-Annotated-Biography-ebook/dp/B0GSSG8DH2/ref=zg_bs_g_157056011_d_sccl_14/130-8160758-9580038",
-            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
+            "asin": "B0BW6WPQ14",
+            "title": "Monster Girl Inn | The Complete Trilogy",
+            "author": "Misty Vixen",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81-Mtjnch+L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Monster-Girl-Inn-Complete-Trilogy-ebook/dp/B0BW6WPQ14/ref=zg_bs_g_157056011_d_sccl_5/130-9771723-7943566",
+            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0D54PDV4R",
-            "title": "White Gold: An E.J. Kane Mystery",
-            "author": "Micheal E. Jimerson",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/819nIAOrQNL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/White-Gold-J-Kane-Mystery-ebook/dp/B0D54PDV4R/ref=zg_bs_g_157028011_d_sccl_1/130-8160758-9580038",
-            "hook": "A resonant, character-driven novel making waves on the charts today.",
+            "asin": "B0CLLN4DGB",
+            "title": "The Uncatchable Earl: A Sweet Regency Romance (Christmas in London Book 1)",
+            "author": "Rose Pearson",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81T-Piwqt7L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Uncatchable-Earl-Clean-Regency-Romance-ebook/dp/B0CLLN4DGB/ref=zg_bs_g_157028011_d_sccl_2/130-9771723-7943566",
+            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0HHMX4S2Y",
-            "title": "A Reason to Stay : An Amish and Mennonite Christian Romance (The Quilt Shop on Hertzler Road Book 1)",
-            "author": "Elise Meadows",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81fnniRvzmL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Reason-Stay-Mennonite-Christian-Hertzler-ebook/dp/B0HHMX4S2Y/ref=zg_bs_g_158566011_d_sccl_3/130-8160758-9580038",
-            "hook": "Sparks fly in this chart-topping romance pick.",
+            "asin": "B0DM6NJFMG",
+            "title": "Unwrapped: A Second Chance Christmas Romance (Sugar & Spice Book 1)",
+            "author": "Alexis Winter",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81QaUi61BbL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Unwrapped-Second-Chance-Christmas-Romance-ebook/dp/B0DM6NJFMG/ref=zg_bs_g_158566011_d_sccl_2/130-9771723-7943566",
+            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
     ]
