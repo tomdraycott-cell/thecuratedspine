@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B0CYXSKD6F",
-            "title": "12 Coffins",
-            "author": "Lewis Pennington",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/814dhyyptmL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/12-Coffins-Lewis-Pennington-ebook/dp/B0CYXSKD6F/ref=zg_bs_g_158591011_d_sccl_2/141-3166675-5769317",
+            "asin": "B09J1T1CHN",
+            "title": "Redshift: a space opera adventure (Singularity Book 1)",
+            "author": "R.M. Olson",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81MywQ5SDeL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Redshift-space-opera-adventure-Singularity-ebook/dp/B09J1T1CHN/ref=zg_bs_g_158591011_d_sccl_1/144-9360750-4245058",
             "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0DJGKFW1Q",
-            "title": "Goblin Girls Do It Better | The Complete Trilogy",
-            "author": "Misty Vixen",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81hvXvmmTdL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Goblin-Girls-Do-Better-Complete-ebook/dp/B0DJGKFW1Q/ref=zg_bs_g_157056011_d_sccl_5/141-3166675-5769317",
+            "asin": "B00CEMCASC",
+            "title": "Blood Rain",
+            "author": "J.R. Rain",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91T9il4oocL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Blood-Rain-Stories-J-R-ebook/dp/B00CEMCASC/ref=zg_bs_g_157056011_d_sccl_1/144-9360750-4245058",
             "hook": "Step into another era with today's top-trending historical read.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0CG5B1KH6",
-            "title": "Everything You Need To Know",
-            "author": "Emily Brott",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71TGKsnlVUL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Everything-Need-Know-Emily-Brott-ebook/dp/B0CG5B1KH6/ref=zg_bs_g_157028011_d_sccl_2/141-3166675-5769317",
+            "asin": "B06XZXYDL2",
+            "title": "Hat Check: A laugh until you die coastal crime thriller! (A Troy Bodean Tropical Thriller Book 1)",
+            "author": "David F. Berens",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/915kmN4IjRL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Rogue-Wave-Bodean-Tropical-Thriller-ebook/dp/B06XZXYDL2/ref=zg_bs_g_157028011_d_sccl_1/144-9360750-4245058",
             "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0F5PQZW8Y",
-            "title": "Built To Protect: A steamy enemies to lovers bodyguard romance (The Drake Liaisons Series Book 3)",
-            "author": "Kerrie Maxon",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71JL8u+1UUL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Built-Protect-Drake-Liaisons-Kerrie-ebook/dp/B0F5PQZW8Y/ref=zg_bs_g_158566011_d_sccl_3/141-3166675-5769317",
+            "asin": "B007SOL6CW",
+            "title": "Preservation",
+            "author": "Rachael Wade",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81gBq-HBxVL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Preservation-Rachael-Wade-ebook/dp/B007SOL6CW/ref=zg_bs_g_158566011_d_sccl_3/144-9360750-4245058",
             "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
             "genre": "Romance"
         }
