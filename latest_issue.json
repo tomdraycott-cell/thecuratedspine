@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B0DQHLX3YV",
-            "title": "Battlestations (The Iron Fleet Book 1)",
-            "author": "Daniel Gibbs",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/818T63X1+RL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Battlestations-Iron-Fleet-Book-1-ebook/dp/B0DQHLX3YV/ref=zg_bs_g_158591011_d_sccl_2/146-4025397-5022501",
+            "asin": "B0H85DPYQS",
+            "title": "I Can't Believe My Girlfriend's a Zombie: Occupy the Apocalypse (Revised Edition) (I Can't Believe My Girlfriend's a Zombie Series Book 1)",
+            "author": "Jack E. Mohr",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81-Ro67Pp9L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Cant-Believe-Girlfriends-Zombie-Apocalypse-ebook/dp/B0H85DPYQS/ref=zg_bs_g_158591011_d_sccl_3/145-0035775-2103253",
             "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0H4C8WQBZ",
-            "title": "The Mountain Man's Christmas Duo: Two Novellas. High heat. Small town. Later in life.",
-            "author": "Tiffany Bloom",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81XVQeVAZcL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Mountain-Mans-Christmas-Duo-Novellas-ebook/dp/B0H4C8WQBZ/ref=zg_bs_g_157056011_d_sccl_1/146-4025397-5022501",
+            "asin": "B0FGTS9N1H",
+            "title": "Stalkers Vol. 1 and Vol. 2 (Mega Box Set): A Dark College Stalker Romance Gift Box with 10 Books featuring a plus size FMC",
+            "author": "Eloise Alon",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81Qwuso2EYL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Stalkers-Vol-Mega-Box-Set-ebook/dp/B0FGTS9N1H/ref=zg_bs_g_157056011_d_sccl_6/145-0035775-2103253",
             "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0C88Y9LGR",
-            "title": "This Side of Dark",
-            "author": "Caren Hahn",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71T3ZD9dMJL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/This-Side-Dark-Caren-Hahn-ebook/dp/B0C88Y9LGR/ref=zg_bs_g_157028011_d_sccl_1/146-4025397-5022501",
+            "asin": "B0HFDGPNG6",
+            "title": "There's Nothing You Can Do",
+            "author": "Ken Lingo",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/8124d5NdwTL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Theres-Nothing-You-Can-Do-ebook/dp/B0HFDGPNG6/ref=zg_bs_g_157028011_d_sccl_3/145-0035775-2103253",
             "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0FQTKRGVJ",
-            "title": "Jingle Blades: A Sweet Christmas Romantic Comedy (The Peppermint Playbook)",
-            "author": "Tomi Tabb",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81GpqC1kfBL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Jingle-Blades-Christmas-Romantic-Peppermint-ebook/dp/B0FQTKRGVJ/ref=zg_bs_g_158566011_d_sccl_1/146-4025397-5022501",
+            "asin": "B00RBVR37Y",
+            "title": "Somebody Like You (Starlight Hill Book 2)",
+            "author": "Heatherly Bell",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71LGKEPMwAL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Somebody-Like-You-Starlight-standalone-ebook/dp/B00RBVR37Y/ref=zg_bs_g_158566011_d_sccl_2/145-0035775-2103253",
             "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
