@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B07Z2Z2H2J",
-            "title": "Broken Lines: EMP Survival (EMP Survival in a Powerless World Book 1)",
-            "author": "James Hunt",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81Ue2aB9rkL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Broken-Lines-Survival-Powerless-World-ebook/dp/B07Z2Z2H2J/ref=zg_bs_g_158591011_d_sccl_2/138-6840091-8418526",
+            "asin": "B008XJ8LJ2",
+            "title": "Revenge of the Mad Scientist - Book One (Airship Adventure Chronicles 1)",
+            "author": "Lara Nance",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/810uZnAV2hL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Revenge-Mad-Scientist-Adventure-Chronicles-ebook/dp/B008XJ8LJ2/ref=zg_bs_g_158591011_d_sccl_1/146-0845262-9997201",
             "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0GFXMTMH2",
-            "title": "A Warm Place: The Original Series",
-            "author": "Misty Vixen",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71Nh3DpeoTL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Warm-Place-Original-Misty-Vixen-ebook/dp/B0GFXMTMH2/ref=zg_bs_g_157056011_d_sccl_10/138-6840091-8418526",
+            "asin": "B0CTHRDYNC",
+            "title": "A Haunt of Travels: A Collection of Short Horror and Supernatural Stories (Tales from the Void)",
+            "author": "A.W. Mason",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81k+daSdFZL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Haunt-Travels-Collection-Supernatural-Stories-ebook/dp/B0CTHRDYNC/ref=zg_bs_g_157056011_d_sccl_15/146-0845262-9997201",
             "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0H889WWGW",
-            "title": "The Unforgiven: A DS McAllister Crime Thriller (The DS Mia McAllister Series Book 1)",
-            "author": "Annie Dyer",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81AHidiNPZL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Unforgiven-McAllister-Crime-Thriller-Book-ebook/dp/B0H889WWGW/ref=zg_bs_g_157028011_d_sccl_1/138-6840091-8418526",
+            "asin": "B0GHLBQS8P",
+            "title": "Live and Let Pie: A British Senior Sleuth Cozy Mystery (The Baker's Spy Mysteries Book 2)",
+            "author": "Adelaide Mills",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71C-6n2ThxL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Live-Let-Pie-British-Mysteries-ebook/dp/B0GHLBQS8P/ref=zg_bs_g_157028011_d_sccl_2/146-0845262-9997201",
             "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0DP9JH3WC",
-            "title": "Forecasting the Forward: A Hockey, Marriage of Convenience Romance (Mile High Series Book 1)",
-            "author": "Jennifer J Williams",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/816xSoNhwYL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Forecasting-Forward-Marriage-Convenience-Romance-ebook/dp/B0DP9JH3WC/ref=zg_bs_g_158566011_d_sccl_1/138-6840091-8418526",
+            "asin": "B0HMQNBM43",
+            "title": "Extraction: A Clean Romantic Suspense (Silver Tip K-9 Book 1)",
+            "author": "Kate Voss",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/819KjS4EsiL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Extraction-Clean-Romantic-Suspense-Silver-ebook/dp/B0HMQNBM43/ref=zg_bs_g_158566011_d_sccl_1/146-0845262-9997201",
             "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
