@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B0HSNTSB2F",
-            "title": "The All-Blazing",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71gey+BgPyL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/All-Blazing-Sergei-Evland-ebook/dp/B0HSNTSB2F/ref=zg_bs_g_158591011_d_sccl_2/136-6063185-1479861",
+            "asin": "B0HH4HTX9F",
+            "title": "SkyWorld: A Gritty Military Aviation Sci-Fi Action Thriller",
+            "author": "Anthony Robinson",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91vXp+ngpkL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/SkyWorld-Gritty-Military-Aviation-Thriller-ebook/dp/B0HH4HTX9F/ref=zg_bs_g_158591011_d_sccl_1/140-0694863-5819947",
             "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B077SCB1C1",
-            "title": "Wishing on a Blue Star",
-            "author": "Patric Michael",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81hk4IARA-L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Wishing-Blue-Star-Patric-Michael-ebook/dp/B077SCB1C1/ref=zg_bs_g_157056011_d_sccl_10/136-6063185-1479861",
+            "asin": "B0FF5DZ7GV",
+            "title": "Bad Americans: Part I (The Human Tragedy Book 2)",
+            "author": "Tejas Desai",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/51vdstJw6mL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Bad-Americans-Part-Human-Tragedy-ebook/dp/B0FF5DZ7GV/ref=zg_bs_g_157056011_d_sccl_1/140-0694863-5819947",
             "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0F4KXG21Y",
-            "title": "The One Night Stand Before Christmas: A Small Town, Age Gap Holiday Romance (Sycamore Falls Holidays)",
-            "author": "Tracy Leigh",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71lSUf9t7EL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/One-Night-Stand-Before-Christmas-ebook/dp/B0F4KXG21Y/ref=zg_bs_g_157028011_d_sccl_1/136-6063185-1479861",
+            "asin": "B0DWNSVRPB",
+            "title": "Rebel Without a Claus",
+            "author": "Katana Collins",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/713A895B6bL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Rebel-Without-Claus-Katana-Collins-ebook/dp/B0DWNSVRPB/ref=zg_bs_g_157028011_d_sccl_1/140-0694863-5819947",
             "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0FDM6RQSC",
-            "title": "Vixen's Guide to Christmas: A rivals-to-lovers, snowed in, holiday romance (Guide to Love Book 5)",
-            "author": "Chelle Sloan",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81IpgRGLPzL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Vixens-Guide-Christmas-rivals-lovers-ebook/dp/B0FDM6RQSC/ref=zg_bs_g_158566011_d_sccl_2/136-6063185-1479861",
+            "asin": "B0FT1T5TS3",
+            "title": "Tacos & Toboggans: An Age Gap Romance (Bells Pass Book 9)",
+            "author": "Katie Mettner",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71ITS8enyZL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Tacos-Toboggans-Romance-Bells-Pass-ebook/dp/B0FT1T5TS3/ref=zg_bs_g_158566011_d_sccl_3/140-0694863-5819947",
             "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
