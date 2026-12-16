@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B0HH4HTX9F",
-            "title": "SkyWorld: A Gritty Military Aviation Sci-Fi Action Thriller",
-            "author": "Anthony Robinson",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91vXp+ngpkL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/SkyWorld-Gritty-Military-Aviation-Thriller-ebook/dp/B0HH4HTX9F/ref=zg_bs_g_158591011_d_sccl_1/140-0694863-5819947",
+            "asin": "B0G5TLBRBJ",
+            "title": "A Robot Christmas: A Cozy Sci-fi Holiday Novella",
+            "author": "Cameron Coral",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81TNlFzxJUL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Robot-Christmas-Sci-fi-Holiday-Novella-ebook/dp/B0G5TLBRBJ/ref=zg_bs_g_158591011_d_sccl_1/134-3228394-5299761",
             "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0FF5DZ7GV",
-            "title": "Bad Americans: Part I (The Human Tragedy Book 2)",
-            "author": "Tejas Desai",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/51vdstJw6mL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Bad-Americans-Part-Human-Tragedy-ebook/dp/B0FF5DZ7GV/ref=zg_bs_g_157056011_d_sccl_1/140-0694863-5819947",
+            "asin": "B0HVXZGHSG",
+            "title": "Friedrich Schiller: Collected Works (Annotated and illustrated): William Tell, Mary Stuart, The Robbers, Don Carlos, Wallenst",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91ZR2Z-SlOL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Friedrich-Schiller-illustrated-Wallenstein-Literature-ebook/dp/B0HVXZGHSG/ref=zg_bs_g_157056011_d_sccl_7/134-3228394-5299761",
             "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0DWNSVRPB",
-            "title": "Rebel Without a Claus",
-            "author": "Katana Collins",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/713A895B6bL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Rebel-Without-Claus-Katana-Collins-ebook/dp/B0DWNSVRPB/ref=zg_bs_g_157028011_d_sccl_1/140-0694863-5819947",
+            "asin": "B0GHZSDP8V",
+            "title": "The DCI Walker Collection Books 4-6: A Lancashire Detective Mystery (DCI Walker Crime Thrillers)",
+            "author": "JJ Richards",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71cblSi7q7L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/DCI-Walker-Collection-Books-4-6-ebook/dp/B0GHZSDP8V/ref=zg_bs_g_157028011_d_sccl_2/134-3228394-5299761",
             "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0FT1T5TS3",
-            "title": "Tacos & Toboggans: An Age Gap Romance (Bells Pass Book 9)",
-            "author": "Katie Mettner",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71ITS8enyZL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Tacos-Toboggans-Romance-Bells-Pass-ebook/dp/B0FT1T5TS3/ref=zg_bs_g_158566011_d_sccl_3/140-0694863-5819947",
+            "asin": "B00NQGX5Z2",
+            "title": "Her Mistletoe Cowboy: A Small-Town Holiday Western Romance",
+            "author": "Alissa Callen",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91Wv2x1L-6L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Mistletoe-Cowboy-Wildflower-Ranch-Book-ebook/dp/B00NQGX5Z2/ref=zg_bs_g_158566011_d_sccl_2/134-3228394-5299761",
             "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
