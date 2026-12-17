@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B08RW51LH2",
-            "title": "Extinction Protocol : Rogue: A Dystopian Sci-fi Post Apocalyptic Saga",
-            "author": "Marc Landau",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81TpeSBxnVL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Extinction-Protocol-Dystopian-Sci-fi-Apocalyptic-ebook/dp/B08RW51LH2/ref=zg_bs_g_158591011_d_sccl_2/131-5038102-7626653",
+            "asin": "B0H6R2TZZK",
+            "title": "The Chronicles of Jeremiah",
+            "author": "Tim Jackson",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81II4i+ORuL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Chronicles-Jeremiah-Tim-Jackson-ebook/dp/B0H6R2TZZK/ref=zg_bs_g_158591011_d_sccl_3/140-7044318-2079366",
             "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0HTKB4N7S",
-            "title": "A Tomb Unsealed (Illustrated): Classic Tales of Mummies, Curses and Ancient Gods",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71jfYyus5YL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Tomb-Unsealed-Illustrated-Classic-Mummies-ebook/dp/B0HTKB4N7S/ref=zg_bs_g_157056011_d_sccl_10/131-5038102-7626653",
+            "asin": "B0H6829HKZ",
+            "title": "The Bront\u00eb Sisters: The Complete Novels and Poems (Annotated and Illustrated): All Seven Novels \u2014 Including Jane Eyre, Wuthering Heights & The Tenant of Wildfell Hall (The Women's Classic Library)",
+            "author": "Charlotte Bront\u00eb",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81CyHZzV4BL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Bront%C3%AB-Sisters-Annotated-Illustrated-Including-ebook/dp/B0H6829HKZ/ref=zg_bs_g_157056011_d_sccl_15/140-7044318-2079366",
             "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0HJY3HNQ8",
-            "title": "The Choices We Made: A Novel of World War II",
-            "author": "Andy Kutler",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81xuJ3Xum4L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Choices-We-Made-Novel-World-ebook/dp/B0HJY3HNQ8/ref=zg_bs_g_157028011_d_sccl_4/131-5038102-7626653",
+            "asin": "B0HM4V9FS8",
+            "title": "Vixen and her Best Friend (Sleigh Belles Book 1)",
+            "author": "Serenity Woods",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81vpiFT1n5L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Vixen-Best-Friend-Sleigh-Belles-ebook/dp/B0HM4V9FS8/ref=zg_bs_g_157028011_d_sccl_2/140-7044318-2079366",
             "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0FDSP3RPL",
-            "title": "Christmas Watch (The Watchers Book 2)",
-            "author": "Petie McCarty",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71cCLZjBoRL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Christmas-Watch-Watchers-Book-2-ebook/dp/B0FDSP3RPL/ref=zg_bs_g_158566011_d_sccl_3/131-5038102-7626653",
+            "asin": "B0CDSQM39T",
+            "title": "SEAL's Providence: A Later in Life Protector Romance (Red Falcon Team Book 4)",
+            "author": "Lynne St. James",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91AwzaYkuEL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/SEALs-Providence-Friends-Protector-Romance-ebook/dp/B0CDSQM39T/ref=zg_bs_g_158566011_d_sccl_4/140-7044318-2079366",
             "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
