@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0H6R2TZZK",
-            "title": "The Chronicles of Jeremiah",
-            "author": "Tim Jackson",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81II4i+ORuL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Chronicles-Jeremiah-Tim-Jackson-ebook/dp/B0H6R2TZZK/ref=zg_bs_g_158591011_d_sccl_3/140-7044318-2079366",
-            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
+            "asin": "B0HV6XXV2J",
+            "title": "ATTRITION: The Patient Lady (IONA VENN IMPOSSIBLE-CRIME THRILLERS Book 4)",
+            "author": "Zoe Birdwhistle",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/813wDRCAH+L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/ATTRITION-Patient-Lady-IMPOSSIBLE-CRIME-THRILLERS-ebook/dp/B0HV6XXV2J/ref=zg_bs_g_158591011_d_sccl_3/132-4409589-8424155",
+            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0H6829HKZ",
-            "title": "The Bront\u00eb Sisters: The Complete Novels and Poems (Annotated and Illustrated): All Seven Novels \u2014 Including Jane Eyre, Wuthering Heights & The Tenant of Wildfell Hall (The Women's Classic Library)",
-            "author": "Charlotte Bront\u00eb",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81CyHZzV4BL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Bront%C3%AB-Sisters-Annotated-Illustrated-Including-ebook/dp/B0H6829HKZ/ref=zg_bs_g_157056011_d_sccl_15/140-7044318-2079366",
-            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
+            "asin": "B01NAAM2R1",
+            "title": "'Tis the Season: Two short holiday stories",
+            "author": "Jean Louise",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71eEqCb1vcL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Tis-Season-short-holiday-stories-ebook/dp/B01NAAM2R1/ref=zg_bs_g_157056011_d_sccl_11/132-4409589-8424155",
+            "hook": "Step into another era with today's top-trending historical read.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0HM4V9FS8",
-            "title": "Vixen and her Best Friend (Sleigh Belles Book 1)",
-            "author": "Serenity Woods",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81vpiFT1n5L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Vixen-Best-Friend-Sleigh-Belles-ebook/dp/B0HM4V9FS8/ref=zg_bs_g_157028011_d_sccl_2/140-7044318-2079366",
-            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
+            "asin": "B0HTKDX483",
+            "title": "Return to Santa: An Evergreen Hills Romance",
+            "author": "Ivy Sinclair",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81EZhCIn7PL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Return-Santa-Evergreen-Hills-Romance-ebook/dp/B0HTKDX483/ref=zg_bs_g_157028011_d_sccl_1/132-4409589-8424155",
+            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0CDSQM39T",
-            "title": "SEAL's Providence: A Later in Life Protector Romance (Red Falcon Team Book 4)",
-            "author": "Lynne St. James",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91AwzaYkuEL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/SEALs-Providence-Friends-Protector-Romance-ebook/dp/B0CDSQM39T/ref=zg_bs_g_158566011_d_sccl_4/140-7044318-2079366",
-            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
+            "asin": "B07YF4HGCJ",
+            "title": "Hula Girl: A Steamy Stand-Alone Romance",
+            "author": "Lara Ward Cosio",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81230NhDZbL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Hula-Girl-Lara-Ward-Cosio-ebook/dp/B07YF4HGCJ/ref=zg_bs_g_158566011_d_sccl_6/132-4409589-8424155",
+            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
             "genre": "Romance"
         }
     ]
