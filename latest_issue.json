@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HWHS2M58",
-            "title": "Before the Dark: An EMP Post Apocalypse Survival Thriller",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71X4e+jtVXL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/dp/B0HWHS2M58/ref=zg_bs_g_158591011_d_sccl_2/139-0113354-5238374",
-            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
+            "asin": "B0DPN38PHN",
+            "title": "Operation Kringle: A Holiday Time Travel Thriller (The Christmas Initative Book 1)",
+            "author": "R.D. Brady",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81cyoONpqyL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Operation-Kringle-Holiday-Travel-Thriller-ebook/dp/B0DPN38PHN/ref=zg_bs_g_158591011_d_sccl_2/142-5215275-2878467",
+            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B079GFWZKD",
-            "title": "The Complete Novels of H. G. Wells: Over 55 Works: The Time Machine, The Island of Doctor Moreau, The Invisible Man, The War of the Worlds, The History of Mr. Polly, The War in the Air and many more",
-            "author": "Herbert George Wells",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81JNPvRdjlL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Complete-Novels-Wells-Over-Works-ebook/dp/B079GFWZKD/ref=zg_bs_g_157056011_d_sccl_5/139-0113354-5238374",
-            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
+            "asin": "B07336P35W",
+            "title": "Leo Tolstoy: The Complete Novels and Novellas (EverGreen Classics)",
+            "author": "Leo Tolstoy",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71BA+kBPuqL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Leo-Tolstoy-Complete-Novellas-EverGreen-ebook/dp/B07336P35W/ref=zg_bs_g_157056011_d_sccl_5/142-5215275-2878467",
+            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0BCZ27QQD",
-            "title": "The Christmas One Night Stand: Hunter & Zara's story. Standalone Enemies to Lovers Holiday Romance (Morally Grey Billionaires)",
-            "author": "L. Steele",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91C-7IJBcRL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Christmas-One-Night-Stand-Standalone-ebook/dp/B0BCZ27QQD/ref=zg_bs_g_157028011_d_sccl_2/139-0113354-5238374",
-            "hook": "A resonant, character-driven novel making waves on the charts today.",
+            "asin": "B0HNNHCQNL",
+            "title": "Memories Live Here: A Suspense Thriller (CHERL Book 1) (The CHERL Series)",
+            "author": "Marc Sheinbaum",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/716ILxFmbWL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Memories-Live-Here-Suspense-Thriller-ebook/dp/B0HNNHCQNL/ref=zg_bs_g_157028011_d_sccl_4/142-5215275-2878467",
+            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0CW1CCW9M",
-            "title": "The Scandalous Diary of Lily Layton (Sins & Sensibilities Book 2)",
-            "author": "Stacy Reid",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81JWzpU7diL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Scandalous-Diary-Lily-Layton-Sensibilities-ebook/dp/B0CW1CCW9M/ref=zg_bs_g_158566011_d_sccl_7/139-0113354-5238374",
-            "hook": "Sparks fly in this chart-topping romance pick.",
+            "asin": "B0BVLN4S5C",
+            "title": "Bite the Woman That Feeds: A Dark Fantasy Romance (Dirty Blood Book 1)",
+            "author": "Penelope Barsetti",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81MQq16zqqL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Bite-Woman-That-Feeds-Fantasy-ebook/dp/B0BVLN4S5C/ref=zg_bs_g_158566011_d_sccl_7/142-5215275-2878467",
+            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
     ]
