@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B00QXNB5BQ",
-            "title": "Smoke Rising: The Supernatural Bounty Hunter Files (Book 1 of 10): An Urban Fantasy Shifter Series (The Supernatural Bounty Hunter Series)",
-            "author": "Craig Halloran",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/814OVjFyz5L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Smoke-Rising-Supernatural-Fantasy-Shifter-ebook/dp/B00QXNB5BQ/ref=zg_bs_g_158591011_d_sccl_5/131-5234790-6689946",
-            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
+            "asin": "B0HWHS2M58",
+            "title": "Before the Dark: An EMP Post Apocalypse Survival Thriller",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71X4e+jtVXL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/dp/B0HWHS2M58/ref=zg_bs_g_158591011_d_sccl_2/139-0113354-5238374",
+            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B077J3JGJJ",
-            "title": "Make the Yuletide Gay",
-            "author": "Addison Albright",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91rxmDGAVAL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Make-Yuletide-Gay-Addison-Albright-ebook/dp/B077J3JGJJ/ref=zg_bs_g_157056011_d_sccl_13/131-5234790-6689946",
-            "hook": "Step into another era with today's top-trending historical read.",
+            "asin": "B079GFWZKD",
+            "title": "The Complete Novels of H. G. Wells: Over 55 Works: The Time Machine, The Island of Doctor Moreau, The Invisible Man, The War of the Worlds, The History of Mr. Polly, The War in the Air and many more",
+            "author": "Herbert George Wells",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81JNPvRdjlL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Complete-Novels-Wells-Over-Works-ebook/dp/B079GFWZKD/ref=zg_bs_g_157056011_d_sccl_5/139-0113354-5238374",
+            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0HNDY3LJN",
-            "title": "Darting of the Eyes (Chris Hamilton Book 5)",
-            "author": "Jim Davidson",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/61Q4ds6z3mL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Darting-Eyes-Chris-Hamilton-Book-ebook/dp/B0HNDY3LJN/ref=zg_bs_g_157028011_d_sccl_3/131-5234790-6689946",
-            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
+            "asin": "B0BCZ27QQD",
+            "title": "The Christmas One Night Stand: Hunter & Zara's story. Standalone Enemies to Lovers Holiday Romance (Morally Grey Billionaires)",
+            "author": "L. Steele",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91C-7IJBcRL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Christmas-One-Night-Stand-Standalone-ebook/dp/B0BCZ27QQD/ref=zg_bs_g_157028011_d_sccl_2/139-0113354-5238374",
+            "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0916D3SNM",
-            "title": "The Deception You Weave: A Dark College Bully Romance (Maddison Kings University Book 2)",
-            "author": "Tracy Lorraine",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91qDlbi5REL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Deception-You-Weave-Maddison-University-ebook/dp/B0916D3SNM/ref=zg_bs_g_158566011_d_sccl_7/131-5234790-6689946",
-            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
+            "asin": "B0CW1CCW9M",
+            "title": "The Scandalous Diary of Lily Layton (Sins & Sensibilities Book 2)",
+            "author": "Stacy Reid",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81JWzpU7diL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Scandalous-Diary-Lily-Layton-Sensibilities-ebook/dp/B0CW1CCW9M/ref=zg_bs_g_158566011_d_sccl_7/139-0113354-5238374",
+            "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
     ]
