@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0DPN38PHN",
-            "title": "Operation Kringle: A Holiday Time Travel Thriller (The Christmas Initative Book 1)",
-            "author": "R.D. Brady",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81cyoONpqyL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Operation-Kringle-Holiday-Travel-Thriller-ebook/dp/B0DPN38PHN/ref=zg_bs_g_158591011_d_sccl_2/142-5215275-2878467",
-            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
+            "asin": "B0FMFR4Y4X",
+            "title": "Hidden Dimensions - a gripping sci-fi thriller (The Cleaners Book 2)",
+            "author": "George Mazurek",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71rK2zSZByL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Hidden-Dimensions-gripping-sci-fi-thriller-ebook/dp/B0FMFR4Y4X/ref=zg_bs_g_158591011_d_sccl_6/140-6284136-5346811",
+            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B07336P35W",
-            "title": "Leo Tolstoy: The Complete Novels and Novellas (EverGreen Classics)",
-            "author": "Leo Tolstoy",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71BA+kBPuqL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Leo-Tolstoy-Complete-Novellas-EverGreen-ebook/dp/B07336P35W/ref=zg_bs_g_157056011_d_sccl_5/142-5215275-2878467",
-            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
+            "asin": "B0GYZFJ5WQ",
+            "title": "Beneath the Twilight River : A Powerful African Romance of Forbidden Love, Family Secrets, and Healing",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71HNvgFLTdL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Beneath-Twilight-River-Powerful-Forbidden-ebook/dp/B0GYZFJ5WQ/ref=zg_bs_g_157056011_d_sccl_2/140-6284136-5346811",
+            "hook": "Step into another era with today's top-trending historical read.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0HNNHCQNL",
-            "title": "Memories Live Here: A Suspense Thriller (CHERL Book 1) (The CHERL Series)",
-            "author": "Marc Sheinbaum",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/716ILxFmbWL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Memories-Live-Here-Suspense-Thriller-ebook/dp/B0HNNHCQNL/ref=zg_bs_g_157028011_d_sccl_4/142-5215275-2878467",
-            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
+            "asin": "B0DJSF26RT",
+            "title": "Of Empires and Dust (The Bound and The Broken Book 4)",
+            "author": "Ryan Cahill",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/914P3aiSitL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Empires-Dust-Bound-Broken-Book-ebook/dp/B0DJSF26RT/ref=zg_bs_g_157028011_d_sccl_7/140-6284136-5346811",
+            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0BVLN4S5C",
-            "title": "Bite the Woman That Feeds: A Dark Fantasy Romance (Dirty Blood Book 1)",
-            "author": "Penelope Barsetti",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81MQq16zqqL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Bite-Woman-That-Feeds-Fantasy-ebook/dp/B0BVLN4S5C/ref=zg_bs_g_158566011_d_sccl_7/142-5215275-2878467",
-            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
+            "asin": "B0DN25J2YX",
+            "title": "Scarlett and the Kiss Thief (Stolen Kisses and Bad Decisions Book 1)",
+            "author": "Ivy Smoak",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81c9KNg1SFL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Scarlett-Kiss-Thief-Ivy-Smoak-ebook/dp/B0DN25J2YX/ref=zg_bs_g_158566011_d_sccl_9/140-6284136-5346811",
+            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
             "genre": "Romance"
         }
     ]
