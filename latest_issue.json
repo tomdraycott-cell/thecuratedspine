@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HKSQDGVS",
-            "title": "The Atlanteans: A Modern Frankenstein",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71vBsbTqWFL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Atlanteans-Modern-Frankenstein-Alex-Bos-ebook/dp/B0HKSQDGVS/ref=zg_bs_g_158591011_d_sccl_2/136-0987865-1318539",
-            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
+            "asin": "B0CH4733ZY",
+            "title": "The Long Night (Book 1): A Family EMP Survival Thriller in a Grid-Down America",
+            "author": "Alex Bueno",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/61gytFlLyYL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Long-Night-Book-Post-Apocalyptic-Thriller-ebook/dp/B0CH4733ZY/ref=zg_bs_g_158591011_d_sccl_3/136-7714226-4480314",
+            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0D7HGVN4B",
-            "title": "Hogarth's Soul: Three Absolutely Gripping Crime Thrillers in One Set - Page-Turners from the DI Hogarth Mysteries (The DI Hogarth Mysteries - Gripping Adventures Every Time)",
-            "author": "Solomon Carter",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81UdkwInNKL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Hogarths-Soul-Absolutely-Page-Turners-Adventures-ebook/dp/B0D7HGVN4B/ref=zg_bs_g_157056011_d_sccl_2/136-0987865-1318539",
-            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
+            "asin": "B074DW4QB7",
+            "title": "Moby Dick - classic",
+            "author": "Herman Melville",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71DftAlWuLL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Moby-Dick-classic-Herman-Melville-ebook/dp/B074DW4QB7/ref=zg_bs_g_157056011_d_sccl_2/136-7714226-4480314",
+            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B08ZDCN3GQ",
-            "title": "Of Blood And Fire (The Bound and The Broken Book 1)",
-            "author": "Ryan Cahill",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91GkTKpTX7L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Blood-Fire-Fantasy-Adventure-Broken-ebook/dp/B08ZDCN3GQ/ref=zg_bs_g_157028011_d_sccl_6/136-0987865-1318539",
-            "hook": "A resonant, character-driven novel making waves on the charts today.",
+            "asin": "B0HNRTML2C",
+            "title": "SOUTHERN COMFORTS (FITZGERALD HOUSE Book 1)",
+            "author": "Nan Dixon",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91MOZcXV1nL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/SOUTHERN-COMFORTS-FITZGERALD-HOUSE-Book-ebook/dp/B0HNRTML2C/ref=zg_bs_g_157028011_d_sccl_1/136-7714226-4480314",
+            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0H9C3BD7D",
-            "title": "Miss Fairfax and the Secret Symphony: Clean Regency mystery romance (Treacherous Treasures #3) (Dazzling Debutantes Book 13)",
-            "author": "C. N. Jarrett",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71lQAR8h++L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Miss-Fairfax-Secret-Symphony-Treacherous-ebook/dp/B0H9C3BD7D/ref=zg_bs_g_158566011_d_sccl_7/136-0987865-1318539",
-            "hook": "Sparks fly in this chart-topping romance pick.",
+            "asin": "B09V4JKS8K",
+            "title": "Part-Time Elves",
+            "author": "Maureen Driscoll",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71JuB8Zl2KL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Part-Time-Elves-Maureen-Driscoll-ebook/dp/B09V4JKS8K/ref=zg_bs_g_158566011_d_sccl_2/136-7714226-4480314",
+            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
     ]
