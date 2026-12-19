@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0FMFR4Y4X",
-            "title": "Hidden Dimensions - a gripping sci-fi thriller (The Cleaners Book 2)",
-            "author": "George Mazurek",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71rK2zSZByL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Hidden-Dimensions-gripping-sci-fi-thriller-ebook/dp/B0FMFR4Y4X/ref=zg_bs_g_158591011_d_sccl_6/140-6284136-5346811",
-            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
+            "asin": "B0HKSQDGVS",
+            "title": "The Atlanteans: A Modern Frankenstein",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71vBsbTqWFL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Atlanteans-Modern-Frankenstein-Alex-Bos-ebook/dp/B0HKSQDGVS/ref=zg_bs_g_158591011_d_sccl_2/136-0987865-1318539",
+            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0GYZFJ5WQ",
-            "title": "Beneath the Twilight River : A Powerful African Romance of Forbidden Love, Family Secrets, and Healing",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71HNvgFLTdL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Beneath-Twilight-River-Powerful-Forbidden-ebook/dp/B0GYZFJ5WQ/ref=zg_bs_g_157056011_d_sccl_2/140-6284136-5346811",
-            "hook": "Step into another era with today's top-trending historical read.",
+            "asin": "B0D7HGVN4B",
+            "title": "Hogarth's Soul: Three Absolutely Gripping Crime Thrillers in One Set - Page-Turners from the DI Hogarth Mysteries (The DI Hogarth Mysteries - Gripping Adventures Every Time)",
+            "author": "Solomon Carter",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81UdkwInNKL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Hogarths-Soul-Absolutely-Page-Turners-Adventures-ebook/dp/B0D7HGVN4B/ref=zg_bs_g_157056011_d_sccl_2/136-0987865-1318539",
+            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0DJSF26RT",
-            "title": "Of Empires and Dust (The Bound and The Broken Book 4)",
+            "asin": "B08ZDCN3GQ",
+            "title": "Of Blood And Fire (The Bound and The Broken Book 1)",
             "author": "Ryan Cahill",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/914P3aiSitL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Empires-Dust-Bound-Broken-Book-ebook/dp/B0DJSF26RT/ref=zg_bs_g_157028011_d_sccl_7/140-6284136-5346811",
-            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91GkTKpTX7L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Blood-Fire-Fantasy-Adventure-Broken-ebook/dp/B08ZDCN3GQ/ref=zg_bs_g_157028011_d_sccl_6/136-0987865-1318539",
+            "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0DN25J2YX",
-            "title": "Scarlett and the Kiss Thief (Stolen Kisses and Bad Decisions Book 1)",
-            "author": "Ivy Smoak",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81c9KNg1SFL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Scarlett-Kiss-Thief-Ivy-Smoak-ebook/dp/B0DN25J2YX/ref=zg_bs_g_158566011_d_sccl_9/140-6284136-5346811",
-            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
+            "asin": "B0H9C3BD7D",
+            "title": "Miss Fairfax and the Secret Symphony: Clean Regency mystery romance (Treacherous Treasures #3) (Dazzling Debutantes Book 13)",
+            "author": "C. N. Jarrett",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71lQAR8h++L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Miss-Fairfax-Secret-Symphony-Treacherous-ebook/dp/B0H9C3BD7D/ref=zg_bs_g_158566011_d_sccl_7/136-0987865-1318539",
+            "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
     ]
