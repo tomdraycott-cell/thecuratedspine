@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0DM5728RW",
-            "title": "Salamandiun's Court: A Space Opera (Salamandiun's Court (A Galactic Terror Story) Book 1)",
-            "author": "Michael Robertson",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/818CAdFj3DL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Salamandiuns-Court-Seven-Galactic-Terror-ebook/dp/B0DM5728RW/ref=zg_bs_g_158591011_d_sccl_6/139-8848968-4672941",
-            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
+            "asin": "B0HQPFGMYT",
+            "title": "Of Soul and Steam: The Ruh Book 1",
+            "author": "Ibraheem Qureshi",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/912N7IqBmuL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Soul-Steam-Ruh-Book-ebook/dp/B0HQPFGMYT/ref=zg_bs_g_158591011_d_sccl_6/142-1482209-4076537",
+            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0DV8J6B83",
-            "title": "Vernon Coleman's Commonplace Book",
-            "author": "Vernon Coleman",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81EIsK7HHdL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Vernon-Colemans-Commonplace-Book-Coleman-ebook/dp/B0DV8J6B83/ref=zg_bs_g_157056011_d_sccl_5/139-8848968-4672941",
-            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
+            "asin": "B08T1MKSHH",
+            "title": "The Complete Mercy's Embrace Trilogy: A delightful sequel to Jane Austen's Persuasion",
+            "author": "Laura Hile",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91BphUkMQhL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Complete-Mercys-Embrace-Trilogy-Austen-Inspired-ebook/dp/B08T1MKSHH/ref=zg_bs_g_157056011_d_sccl_10/142-1482209-4076537",
+            "hook": "Step into another era with today's top-trending historical read.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0H7CKVL9T",
-            "title": "THE CASE OF THE MISSING AMERICAN: a totally gripping and charming English cozy mystery (The Edie Fox Cozy Mysteries Book 1)",
-            "author": "JULIE HIGHMORE",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81VIWQB9YkL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/CASE-MISSING-AMERICAN-gripping-Mysteries-ebook/dp/B0H7CKVL9T/ref=zg_bs_g_157028011_d_sccl_2/139-8848968-4672941",
-            "hook": "A resonant, character-driven novel making waves on the charts today.",
+            "asin": "B09NVZ45TW",
+            "title": "Of War and Ruin (The Bound and The Broken Book 3)",
+            "author": "Ryan Cahill",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81mK48fjLPL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/War-Ruin-Bound-Broken-Book-ebook/dp/B09NVZ45TW/ref=zg_bs_g_157028011_d_sccl_7/142-1482209-4076537",
+            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0HHMCGGH1",
-            "title": "My New Neighbor is a Cowboy Alpha Wolf: A Cozy Eco-Western Fated Mates Romantasy Standalone (The Geeky Girls Guide to a Bunch of Fun Paranomal Western Eco-Romances Book 1)",
-            "author": "Aurora M.F.K.",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81JinMXyZkL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/New-Neighbor-Cowboy-Alpha-Wolf-ebook/dp/B0HHMCGGH1/ref=zg_bs_g_158566011_d_sccl_4/139-8848968-4672941",
-            "hook": "Sparks fly in this chart-topping romance pick.",
+            "asin": "B0BXH2BP3F",
+            "title": "Forgive Me My Sins: An Arranged Marriage Mafia Romance (The Augustine Brothers Book 1)",
+            "author": "Natasha Knight",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/815rIDOJT3L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Forgive-Me-My-Sins-Augustine-ebook/dp/B0BXH2BP3F/ref=zg_bs_g_158566011_d_sccl_8/142-1482209-4076537",
+            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
             "genre": "Romance"
         }
     ]
