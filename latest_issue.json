@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HV4NDL9H",
-            "title": "Before You Escape: A Psychological Thriller",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/618aMI0snGL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Before-You-Escape-Psychological-Thriller-ebook/dp/B0HV4NDL9H/ref=zg_bs_g_158591011_d_sccl_6/141-8503768-3036863",
-            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
+            "asin": "B0DM5728RW",
+            "title": "Salamandiun's Court: A Space Opera (Salamandiun's Court (A Galactic Terror Story) Book 1)",
+            "author": "Michael Robertson",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/818CAdFj3DL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Salamandiuns-Court-Seven-Galactic-Terror-ebook/dp/B0DM5728RW/ref=zg_bs_g_158591011_d_sccl_6/139-8848968-4672941",
+            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0DLPCDLLR",
-            "title": "All the Promises We Cannot Keep",
-            "author": "CJ Redwine",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81Hbb9-p9EL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/All-Promises-We-Cannot-Keep-ebook/dp/B0DLPCDLLR/ref=zg_bs_g_157056011_d_sccl_7/141-8503768-3036863",
-            "hook": "Step into another era with today's top-trending historical read.",
+            "asin": "B0DV8J6B83",
+            "title": "Vernon Coleman's Commonplace Book",
+            "author": "Vernon Coleman",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81EIsK7HHdL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Vernon-Colemans-Commonplace-Book-Coleman-ebook/dp/B0DV8J6B83/ref=zg_bs_g_157056011_d_sccl_5/139-8848968-4672941",
+            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0GX7XK2TL",
-            "title": "THE LANDLADY a totally addictive psychological thriller with a shocking final twist",
-            "author": "Jane E. James",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/814RQYxYQcL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/LANDLADY-addictive-psychological-thriller-shocking-ebook/dp/B0GX7XK2TL/ref=zg_bs_g_157028011_d_sccl_2/141-8503768-3036863",
-            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
+            "asin": "B0H7CKVL9T",
+            "title": "THE CASE OF THE MISSING AMERICAN: a totally gripping and charming English cozy mystery (The Edie Fox Cozy Mysteries Book 1)",
+            "author": "JULIE HIGHMORE",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81VIWQB9YkL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/CASE-MISSING-AMERICAN-gripping-Mysteries-ebook/dp/B0H7CKVL9T/ref=zg_bs_g_157028011_d_sccl_2/139-8848968-4672941",
+            "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0F2GRPBMX",
-            "title": "Wrecked By You (Wilder Horizons): A Spicy Enemies to Lovers, Forced Proximity, Contemporary Romantic Comedy (Wilder Horizons Series)",
-            "author": "Kate Sweden",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71UF+YR2CgL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Wrecked-You-Wilder-Horizons-Contemporary-ebook/dp/B0F2GRPBMX/ref=zg_bs_g_158566011_d_sccl_7/141-8503768-3036863",
-            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
+            "asin": "B0HHMCGGH1",
+            "title": "My New Neighbor is a Cowboy Alpha Wolf: A Cozy Eco-Western Fated Mates Romantasy Standalone (The Geeky Girls Guide to a Bunch of Fun Paranomal Western Eco-Romances Book 1)",
+            "author": "Aurora M.F.K.",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81JinMXyZkL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/New-Neighbor-Cowboy-Alpha-Wolf-ebook/dp/B0HHMCGGH1/ref=zg_bs_g_158566011_d_sccl_4/139-8848968-4672941",
+            "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
     ]
