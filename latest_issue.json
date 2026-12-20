@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B07SC83P32",
-            "title": "The Sleep Experiment: A Dark and Twisted Psychological Thriller of Science Gone Wrong (World's Scariest Legends Book 1)",
-            "author": "Jeremy Bates",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81HQme+jtZL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Sleep-Experiment-edge-your-seat-psychological-ebook/dp/B07SC83P32/ref=zg_bs_g_158591011_d_sccl_5/135-2868054-5201154",
-            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
+            "asin": "B0HV4NDL9H",
+            "title": "Before You Escape: A Psychological Thriller",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/618aMI0snGL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Before-You-Escape-Psychological-Thriller-ebook/dp/B0HV4NDL9H/ref=zg_bs_g_158591011_d_sccl_6/141-8503768-3036863",
+            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B07X5FGL12",
-            "title": "The Complete Anne of Green Gables Collection",
-            "author": "L.M. Montgomery",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81SHEMbxcLL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Anne-Green-Gables-Collection-2020-ebook/dp/B07X5FGL12/ref=zg_bs_g_157056011_d_sccl_7/135-2868054-5201154",
-            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
+            "asin": "B0DLPCDLLR",
+            "title": "All the Promises We Cannot Keep",
+            "author": "CJ Redwine",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81Hbb9-p9EL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/All-Promises-We-Cannot-Keep-ebook/dp/B0DLPCDLLR/ref=zg_bs_g_157056011_d_sccl_7/141-8503768-3036863",
+            "hook": "Step into another era with today's top-trending historical read.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0HQKV7PBX",
-            "title": "Churchill's Freudian Slip: A World War II Spy Thriller",
-            "author": "Hugh Finch",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/810OetOk95L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Churchills-Freudian-Slip-World-Thriller-ebook/dp/B0HQKV7PBX/ref=zg_bs_g_157028011_d_sccl_3/135-2868054-5201154",
-            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
+            "asin": "B0GX7XK2TL",
+            "title": "THE LANDLADY a totally addictive psychological thriller with a shocking final twist",
+            "author": "Jane E. James",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/814RQYxYQcL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/LANDLADY-addictive-psychological-thriller-shocking-ebook/dp/B0GX7XK2TL/ref=zg_bs_g_157028011_d_sccl_2/141-8503768-3036863",
+            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0CXTHPF9C",
-            "title": "Tanner: Small Town Billionaire Romance (The Billionaires of Whispers Book 1)",
-            "author": "Samantha Skye",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81ThuDv8lxL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Tanner-Billionaire-Romance-Billionaires-Whispers-ebook/dp/B0CXTHPF9C/ref=zg_bs_g_158566011_d_sccl_8/135-2868054-5201154",
-            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
+            "asin": "B0F2GRPBMX",
+            "title": "Wrecked By You (Wilder Horizons): A Spicy Enemies to Lovers, Forced Proximity, Contemporary Romantic Comedy (Wilder Horizons Series)",
+            "author": "Kate Sweden",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71UF+YR2CgL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Wrecked-You-Wilder-Horizons-Contemporary-ebook/dp/B0F2GRPBMX/ref=zg_bs_g_158566011_d_sccl_7/141-8503768-3036863",
+            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
             "genre": "Romance"
         }
     ]
