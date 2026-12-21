@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HTVFHN2D",
-            "title": "Pulse and Snow: An EMP Post Apocalypse Prepper Survival Thriller Boxset",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81qZzBJic9L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/dp/B0HTVFHN2D/ref=zg_bs_g_158591011_d_sccl_3/142-9190735-8595142",
-            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
+            "asin": "B0HF7919FH",
+            "title": "Mother: The Awakening",
+            "author": "Andre Templeman",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81IlsOyXHIL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Mother-Awakening-Andre-Templeman-ebook/dp/B0HF7919FH/ref=zg_bs_g_158591011_d_sccl_4/140-4238264-3175941",
+            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0837NH973",
-            "title": "Father Brown (Complete Collection): 53 Murder Mysteries: The Scandal of Father Brown, The Donnington Affair & The Mask of Midas\u2026 (Classic Literature & Fiction Book 100)",
-            "author": "G. K. Chesterton",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71C9yGwX9wL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Father-Brown-Complete-Collection-Donnington-ebook/dp/B0837NH973/ref=zg_bs_g_157056011_d_sccl_12/142-9190735-8595142",
-            "hook": "Step into another era with today's top-trending historical read.",
+            "asin": "B00R1GECO6",
+            "title": "Stories on the Go: 101 Very Short Stories by 101 Authors",
+            "author": "Hugh Howey",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81M7TkVoySL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Stories-Go-Very-Short-Authors-ebook/dp/B00R1GECO6/ref=zg_bs_g_157056011_d_sccl_8/140-4238264-3175941",
+            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B09JYBV8KR",
-            "title": "The Christmas Cruise: Romancing the Royals Book 3",
-            "author": "Barbara Lohr",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/913ufy-NA3L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Christmas-Cruise-Romancing-Royals-Book-ebook/dp/B09JYBV8KR/ref=zg_bs_g_157028011_d_sccl_3/142-9190735-8595142",
-            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
+            "asin": "B08KH2HR19",
+            "title": "Deep Devil (The Deep Series Book 4)",
+            "author": "Nick Sullivan",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91ZR8ZoyEYL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Deep-Devil-Book-4-ebook/dp/B08KH2HR19/ref=zg_bs_g_157028011_d_sccl_2/140-4238264-3175941",
+            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0BX665SKS",
-            "title": "A Train is Late This Christmas (Delightful Christmas Book 8)",
-            "author": "CP Ward",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81THwIiq9+L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Train-Late-This-Christmas-Delightful-ebook/dp/B0BX665SKS/ref=zg_bs_g_158566011_d_sccl_5/142-9190735-8595142",
-            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
+            "asin": "B0CQ3SWVNM",
+            "title": "Dear Mister Frost: A Sweet Small-Town Holiday Romance (Christmas Letters Book 1)",
+            "author": "Shanna Hatfield",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/818t1AEiJqL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Dear-Mister-Frost-Small-Town-Christmas-ebook/dp/B0CQ3SWVNM/ref=zg_bs_g_158566011_d_sccl_7/140-4238264-3175941",
+            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
     ]
