@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B0HQPFGMYT",
-            "title": "Of Soul and Steam: The Ruh Book 1",
-            "author": "Ibraheem Qureshi",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/912N7IqBmuL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Soul-Steam-Ruh-Book-ebook/dp/B0HQPFGMYT/ref=zg_bs_g_158591011_d_sccl_6/142-1482209-4076537",
+            "asin": "B0HTVFHN2D",
+            "title": "Pulse and Snow: An EMP Post Apocalypse Prepper Survival Thriller Boxset",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81qZzBJic9L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/dp/B0HTVFHN2D/ref=zg_bs_g_158591011_d_sccl_3/142-9190735-8595142",
             "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B08T1MKSHH",
-            "title": "The Complete Mercy's Embrace Trilogy: A delightful sequel to Jane Austen's Persuasion",
-            "author": "Laura Hile",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91BphUkMQhL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Complete-Mercys-Embrace-Trilogy-Austen-Inspired-ebook/dp/B08T1MKSHH/ref=zg_bs_g_157056011_d_sccl_10/142-1482209-4076537",
+            "asin": "B0837NH973",
+            "title": "Father Brown (Complete Collection): 53 Murder Mysteries: The Scandal of Father Brown, The Donnington Affair & The Mask of Midas\u2026 (Classic Literature & Fiction Book 100)",
+            "author": "G. K. Chesterton",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71C9yGwX9wL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Father-Brown-Complete-Collection-Donnington-ebook/dp/B0837NH973/ref=zg_bs_g_157056011_d_sccl_12/142-9190735-8595142",
             "hook": "Step into another era with today's top-trending historical read.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B09NVZ45TW",
-            "title": "Of War and Ruin (The Bound and The Broken Book 3)",
-            "author": "Ryan Cahill",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81mK48fjLPL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/War-Ruin-Bound-Broken-Book-ebook/dp/B09NVZ45TW/ref=zg_bs_g_157028011_d_sccl_7/142-1482209-4076537",
+            "asin": "B09JYBV8KR",
+            "title": "The Christmas Cruise: Romancing the Royals Book 3",
+            "author": "Barbara Lohr",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/913ufy-NA3L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Christmas-Cruise-Romancing-Royals-Book-ebook/dp/B09JYBV8KR/ref=zg_bs_g_157028011_d_sccl_3/142-9190735-8595142",
             "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0BXH2BP3F",
-            "title": "Forgive Me My Sins: An Arranged Marriage Mafia Romance (The Augustine Brothers Book 1)",
-            "author": "Natasha Knight",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/815rIDOJT3L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Forgive-Me-My-Sins-Augustine-ebook/dp/B0BXH2BP3F/ref=zg_bs_g_158566011_d_sccl_8/142-1482209-4076537",
+            "asin": "B0BX665SKS",
+            "title": "A Train is Late This Christmas (Delightful Christmas Book 8)",
+            "author": "CP Ward",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81THwIiq9+L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Train-Late-This-Christmas-Delightful-ebook/dp/B0BX665SKS/ref=zg_bs_g_158566011_d_sccl_5/142-9190735-8595142",
             "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
             "genre": "Romance"
         }
