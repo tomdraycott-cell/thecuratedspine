@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HF7919FH",
-            "title": "Mother: The Awakening",
-            "author": "Andre Templeman",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81IlsOyXHIL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Mother-Awakening-Andre-Templeman-ebook/dp/B0HF7919FH/ref=zg_bs_g_158591011_d_sccl_4/140-4238264-3175941",
-            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
+            "asin": "B0HTKHCB2J",
+            "title": "The Last Ferry: An EMP Post Apocalypse Survival Thriller",
+            "author": "Joey Wells",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81zuDDnQAcL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/dp/B0HTKHCB2J/ref=zg_bs_g_158591011_d_sccl_3/145-1945728-9060165",
+            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B00R1GECO6",
-            "title": "Stories on the Go: 101 Very Short Stories by 101 Authors",
-            "author": "Hugh Howey",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81M7TkVoySL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Stories-Go-Very-Short-Authors-ebook/dp/B00R1GECO6/ref=zg_bs_g_157056011_d_sccl_8/140-4238264-3175941",
-            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
+            "asin": "B00KM5F40Y",
+            "title": "Tales from The Lake Vol.1 (The Tales from The Lake series of Horror Anthologies)",
+            "author": "Graham Masterton",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/A1D6bBThhCL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Tales-Lake-Vol-1-Graham-Masterton-ebook/dp/B00KM5F40Y/ref=zg_bs_g_157056011_d_sccl_13/145-1945728-9060165",
+            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B08KH2HR19",
-            "title": "Deep Devil (The Deep Series Book 4)",
-            "author": "Nick Sullivan",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91ZR8ZoyEYL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Deep-Devil-Book-4-ebook/dp/B08KH2HR19/ref=zg_bs_g_157028011_d_sccl_2/140-4238264-3175941",
-            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
+            "asin": "B0D4W68G8Y",
+            "title": "The Way We Play: A small-town, grumpy-sunshine, football romance. (The Bradford Boys)",
+            "author": "Tia Louise",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91KyuGdKp+L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Way-We-Play-small-town-grumpy-sunshine-ebook/dp/B0D4W68G8Y/ref=zg_bs_g_157028011_d_sccl_1/145-1945728-9060165",
+            "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0CQ3SWVNM",
-            "title": "Dear Mister Frost: A Sweet Small-Town Holiday Romance (Christmas Letters Book 1)",
-            "author": "Shanna Hatfield",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/818t1AEiJqL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Dear-Mister-Frost-Small-Town-Christmas-ebook/dp/B0CQ3SWVNM/ref=zg_bs_g_158566011_d_sccl_7/140-4238264-3175941",
-            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
+            "asin": "B01KVQPMAU",
+            "title": "Christmas at Eden Manor",
+            "author": "Noelle Adams",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71-rG82cOCL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Christmas-Eden-Manor-Noelle-Adams-ebook/dp/B01KVQPMAU/ref=zg_bs_g_158566011_d_sccl_3/145-1945728-9060165",
+            "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
     ]
