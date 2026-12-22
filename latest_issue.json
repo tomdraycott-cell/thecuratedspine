@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HTKHCB2J",
-            "title": "The Last Ferry: An EMP Post Apocalypse Survival Thriller",
-            "author": "Joey Wells",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81zuDDnQAcL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/dp/B0HTKHCB2J/ref=zg_bs_g_158591011_d_sccl_3/145-1945728-9060165",
-            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
+            "asin": "B0HTKDWPWM",
+            "title": "The Immortality Shot",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71Gy-IWuXUL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Immortality-Shot-Ross-Carter-ebook/dp/B0HTKDWPWM/ref=zg_bs_g_158591011_d_sccl_2/131-2695516-1234538",
+            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B00KM5F40Y",
-            "title": "Tales from The Lake Vol.1 (The Tales from The Lake series of Horror Anthologies)",
-            "author": "Graham Masterton",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/A1D6bBThhCL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Tales-Lake-Vol-1-Graham-Masterton-ebook/dp/B00KM5F40Y/ref=zg_bs_g_157056011_d_sccl_13/145-1945728-9060165",
-            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
+            "asin": "B00CEL5530",
+            "title": "Mirth, Murder & Mystery",
+            "author": "Jenna Bennett",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81rd8LswjnL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Mirth-Murder-Mystery-Jenna-Bennett-ebook/dp/B00CEL5530/ref=zg_bs_g_157056011_d_sccl_14/131-2695516-1234538",
+            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0D4W68G8Y",
-            "title": "The Way We Play: A small-town, grumpy-sunshine, football romance. (The Bradford Boys)",
-            "author": "Tia Louise",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91KyuGdKp+L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Way-We-Play-small-town-grumpy-sunshine-ebook/dp/B0D4W68G8Y/ref=zg_bs_g_157028011_d_sccl_1/145-1945728-9060165",
-            "hook": "A resonant, character-driven novel making waves on the charts today.",
+            "asin": "B0FY3Z4F68",
+            "title": "A Navy SEAL, A Ranger and A Marine walk into a bar: Special Forces Justice - Book One",
+            "author": "Anthony Vincent Bruno",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71ixtJ1+hwL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Navy-SEAL-Ranger-Marine-walk-ebook/dp/B0FY3Z4F68/ref=zg_bs_g_157028011_d_sccl_1/131-2695516-1234538",
+            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B01KVQPMAU",
-            "title": "Christmas at Eden Manor",
-            "author": "Noelle Adams",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71-rG82cOCL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Christmas-Eden-Manor-Noelle-Adams-ebook/dp/B01KVQPMAU/ref=zg_bs_g_158566011_d_sccl_3/145-1945728-9060165",
-            "hook": "Sparks fly in this chart-topping romance pick.",
+            "asin": "B0FLWWG13P",
+            "title": "Oh, What Fun It Is To Ride: A Grumpy Sunshine Small-Town Holiday Romcom (Sleigh All Day Holiday Romances)",
+            "author": "Logan Chance",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/916sUkEjTiL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Oh-What-Fun-Ride-Small-Town-ebook/dp/B0FLWWG13P/ref=zg_bs_g_158566011_d_sccl_4/131-2695516-1234538",
+            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
     ]
