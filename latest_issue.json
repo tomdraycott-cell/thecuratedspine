@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B0HTKDWPWM",
-            "title": "The Immortality Shot",
+            "asin": "B0HW18L8CL",
+            "title": "The Hail Code: Aged By Law",
             "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71Gy-IWuXUL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Immortality-Shot-Ross-Carter-ebook/dp/B0HTKDWPWM/ref=zg_bs_g_158591011_d_sccl_2/131-2695516-1234538",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81-S1kaWJzL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Hail-Code-Aged-Law-ebook/dp/B0HW18L8CL/ref=zg_bs_g_158591011_d_sccl_3/144-8126153-6869221",
             "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B00CEL5530",
-            "title": "Mirth, Murder & Mystery",
-            "author": "Jenna Bennett",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81rd8LswjnL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Mirth-Murder-Mystery-Jenna-Bennett-ebook/dp/B00CEL5530/ref=zg_bs_g_157056011_d_sccl_14/131-2695516-1234538",
+            "asin": "B0HX3S3HS2",
+            "title": "The Adventure Collection: Gulliver's Travels, Treasure Island, The Merry Adventures of Robin Hood, The Jungle Book and White ",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81YsHX6ex+L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Adventure-Collection-Gullivers-Treasure-Adventures-ebook/dp/B0HX3S3HS2/ref=zg_bs_g_157056011_d_sccl_16/144-8126153-6869221",
             "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0FY3Z4F68",
-            "title": "A Navy SEAL, A Ranger and A Marine walk into a bar: Special Forces Justice - Book One",
-            "author": "Anthony Vincent Bruno",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71ixtJ1+hwL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Navy-SEAL-Ranger-Marine-walk-ebook/dp/B0FY3Z4F68/ref=zg_bs_g_157028011_d_sccl_1/131-2695516-1234538",
+            "asin": "B07T4Z3SMP",
+            "title": "Necessary Sins (Lazare Family Saga Book 1)",
+            "author": "Elizabeth Bell",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91cz+q38pBL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Necessary-Sins-Lazare-Family-Saga-ebook/dp/B07T4Z3SMP/ref=zg_bs_g_157028011_d_sccl_3/144-8126153-6869221",
             "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0FLWWG13P",
-            "title": "Oh, What Fun It Is To Ride: A Grumpy Sunshine Small-Town Holiday Romcom (Sleigh All Day Holiday Romances)",
-            "author": "Logan Chance",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/916sUkEjTiL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Oh-What-Fun-Ride-Small-Town-ebook/dp/B0FLWWG13P/ref=zg_bs_g_158566011_d_sccl_4/131-2695516-1234538",
+            "asin": "B0DSRPZ7NY",
+            "title": "The Good Girl Effect: A Single Dad/Nanny Forbidden Romance (Salacious Legacy Book 1)",
+            "author": "Sara Cate",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81JduP1864L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Good-Girl-Effect-Salacious-Legacy-ebook/dp/B0DSRPZ7NY/ref=zg_bs_g_158566011_d_sccl_4/144-8126153-6869221",
             "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
