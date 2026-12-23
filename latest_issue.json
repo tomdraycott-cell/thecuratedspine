@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HW18L8CL",
-            "title": "The Hail Code: Aged By Law",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81-S1kaWJzL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Hail-Code-Aged-Law-ebook/dp/B0HW18L8CL/ref=zg_bs_g_158591011_d_sccl_3/144-8126153-6869221",
-            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
+            "asin": "B07P3WZG83",
+            "title": "Wings of Earth: 1 - Echoes of Starlight: A Smart Space Opera Series",
+            "author": "Eric Michael Craig",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81eaAKd6b3L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Wings-Earth-Echoes-Starlight-space-ebook/dp/B07P3WZG83/ref=zg_bs_g_158591011_d_sccl_2/133-5776310-7999910",
+            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0HX3S3HS2",
-            "title": "The Adventure Collection: Gulliver's Travels, Treasure Island, The Merry Adventures of Robin Hood, The Jungle Book and White ",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81YsHX6ex+L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Adventure-Collection-Gullivers-Treasure-Adventures-ebook/dp/B0HX3S3HS2/ref=zg_bs_g_157056011_d_sccl_16/144-8126153-6869221",
-            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
+            "asin": "B083WPZ83D",
+            "title": "Take Us to a Better Place: Stories",
+            "author": "Madeline Ashby",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91OQOcdjfZL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Take-Us-Better-Place-Stories-ebook/dp/B083WPZ83D/ref=zg_bs_g_157056011_d_sccl_17/133-5776310-7999910",
+            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B07T4Z3SMP",
-            "title": "Necessary Sins (Lazare Family Saga Book 1)",
-            "author": "Elizabeth Bell",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91cz+q38pBL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Necessary-Sins-Lazare-Family-Saga-ebook/dp/B07T4Z3SMP/ref=zg_bs_g_157028011_d_sccl_3/144-8126153-6869221",
-            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
+            "asin": "B0HHSW41JC",
+            "title": "No Trail Back: A Riley Marsh K-9 Search & Rescue Mystery - Book 1 (Riley Marsh K-9 Search & Rescue Mysteries)",
+            "author": "Mara Perry",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91se0byvb+L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/No-Trail-Back-Mystery-Mysteries-ebook/dp/B0HHSW41JC/ref=zg_bs_g_157028011_d_sccl_1/133-5776310-7999910",
+            "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0DSRPZ7NY",
-            "title": "The Good Girl Effect: A Single Dad/Nanny Forbidden Romance (Salacious Legacy Book 1)",
-            "author": "Sara Cate",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81JduP1864L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Good-Girl-Effect-Salacious-Legacy-ebook/dp/B0DSRPZ7NY/ref=zg_bs_g_158566011_d_sccl_4/144-8126153-6869221",
-            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
+            "asin": "B0BJFL5S13",
+            "title": "Christmas Blizzard: A Sweet Holiday Romance (Southern Storms Book 4)",
+            "author": "Lexie Nicholas",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81Np3EnxYJL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Christmas-Blizzard-Holiday-Romance-Southern-ebook/dp/B0BJFL5S13/ref=zg_bs_g_158566011_d_sccl_6/133-5776310-7999910",
+            "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
     ]
