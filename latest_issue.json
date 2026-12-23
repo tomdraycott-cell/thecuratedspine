@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B07P3WZG83",
-            "title": "Wings of Earth: 1 - Echoes of Starlight: A Smart Space Opera Series",
-            "author": "Eric Michael Craig",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81eaAKd6b3L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Wings-Earth-Echoes-Starlight-space-ebook/dp/B07P3WZG83/ref=zg_bs_g_158591011_d_sccl_2/133-5776310-7999910",
-            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
+            "asin": "B079BPK9LX",
+            "title": "Rescued by Qaiyaan (Galactic Pirate Brides Book 1)",
+            "author": "Tamsin Ley",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/918MTMDd0XL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Rescued-Qaiyaan-Galactic-Pirate-Brides-ebook/dp/B079BPK9LX/ref=zg_bs_g_158591011_d_sccl_2/146-0905533-1267946",
+            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B083WPZ83D",
-            "title": "Take Us to a Better Place: Stories",
-            "author": "Madeline Ashby",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91OQOcdjfZL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Take-Us-Better-Place-Stories-ebook/dp/B083WPZ83D/ref=zg_bs_g_157056011_d_sccl_17/133-5776310-7999910",
-            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
+            "asin": "B01DSQN0EU",
+            "title": "Lone Star Cowboy League: The Founding Years Sampler: A Western Marriage of Convenience Romance",
+            "author": "Renee Ryan",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91eFp+A7tBL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/LIH-Cowboy-League-Founding-sampler-ebook/dp/B01DSQN0EU/ref=zg_bs_g_157056011_d_sccl_19/146-0905533-1267946",
+            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0HHSW41JC",
-            "title": "No Trail Back: A Riley Marsh K-9 Search & Rescue Mystery - Book 1 (Riley Marsh K-9 Search & Rescue Mysteries)",
-            "author": "Mara Perry",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91se0byvb+L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/No-Trail-Back-Mystery-Mysteries-ebook/dp/B0HHSW41JC/ref=zg_bs_g_157028011_d_sccl_1/133-5776310-7999910",
-            "hook": "A resonant, character-driven novel making waves on the charts today.",
+            "asin": "B0CW1FYBHK",
+            "title": "The Little Sushi Chef (Knives & Flames Series Book 1)",
+            "author": "Ty Hutchinson",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71jh9M885GL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Little-Sushi-Hutchinson-Psychological-Thriller-ebook/dp/B0CW1FYBHK/ref=zg_bs_g_157028011_d_sccl_5/146-0905533-1267946",
+            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0BJFL5S13",
-            "title": "Christmas Blizzard: A Sweet Holiday Romance (Southern Storms Book 4)",
-            "author": "Lexie Nicholas",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81Np3EnxYJL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Christmas-Blizzard-Holiday-Romance-Southern-ebook/dp/B0BJFL5S13/ref=zg_bs_g_158566011_d_sccl_6/133-5776310-7999910",
-            "hook": "Sparks fly in this chart-topping romance pick.",
+            "asin": "B08R332NC9",
+            "title": "Beginnings of Love: A Contemporary Western Romance Boxset (Books 1 & 2)",
+            "author": "Erin Wright",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91eCIm2-VtL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Beginnings-Love-Contemporary-Western-Romance-ebook/dp/B08R332NC9/ref=zg_bs_g_158566011_d_sccl_5/146-0905533-1267946",
+            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
     ]
