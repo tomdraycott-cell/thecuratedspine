@@ -1,39 +1,30 @@
 {
     "books": [
         {
-            "asin": "B0B645ZC3M",
-            "title": "Hometown Space Pirate (Viraquin Voyage Book 1)",
-            "author": "C.G. Harris",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81OHzAtM55L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Hometown-Space-Pirate-Viraquin-Voyage-ebook/dp/B0B645ZC3M/ref=zg_bs_g_158591011_d_sccl_3/143-2764987-3382537",
-            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
+            "asin": "B0HTN9XGRJ",
+            "title": "Synthetic: A Dystopian Technothriller",
+            "author": "Udi Dagan",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81hPakqUhwL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Synthetic-Dystopian-Technothriller-Udi-Dagan-ebook/dp/B0HTN9XGRJ/ref=zg_bs_g_158591011_d_sccl_2/132-0162960-3098242",
+            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0DZ22FGJW",
-            "title": "Gritty Enchantment: This Sh*t Ain't No Fairytale",
-            "author": "MoKisses",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71CUvoJuCHL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Gritty-Enchantment-This-Aint-Fairytale-ebook/dp/B0DZ22FGJW/ref=zg_bs_g_157056011_d_sccl_1/143-2764987-3382537",
-            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
-            "genre": "Historical Fiction"
-        },
-        {
-            "asin": "B0GN2PTDFY",
-            "title": "SIX HOURS TO LIVE an addictive British crime thriller full of twists (Detective Abigail Morton Book 1)",
-            "author": "CHARLIE GALLAGHER",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/814X3c1zXBL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/addictive-British-thriller-Abigail-Thrillers-ebook/dp/B0GN2PTDFY/ref=zg_bs_g_157028011_d_sccl_7/143-2764987-3382537",
-            "hook": "A resonant, character-driven novel making waves on the charts today.",
+            "asin": "B0GGCCKQB4",
+            "title": "Apple Blossom Winter: An Uplifting Small-Town Romance \u2013 The Perfect Cozy Christmas Read (Bramblewell, Where Every Heart Finds Its Home Book 4)",
+            "author": "Rosie Callahan",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91gQm7r5zDL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Apple-Blossom-Winter-Small-Town-Bramblewell-ebook/dp/B0GGCCKQB4/ref=zg_bs_g_157028011_d_sccl_2/132-0162960-3098242",
+            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0FJ8QVVZV",
-            "title": "Til Dust Do Us Part (Hearts Bound By Dust Book 1)",
-            "author": "Catie O'Neill",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71jgcnYSiaL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Dust-Part-Hearts-Bound-Book-ebook/dp/B0FJ8QVVZV/ref=zg_bs_g_158566011_d_sccl_7/143-2764987-3382537",
-            "hook": "Sparks fly in this chart-topping romance pick.",
+            "asin": "B081TN69C5",
+            "title": "Moon Marked Trilogy (Fox Pack Book 1)",
+            "author": "Aimee Easterling",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81n2ET4EbOL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Moon-Marked-Trilogy-Aimee-Easterling-ebook/dp/B081TN69C5/ref=zg_bs_g_158566011_d_sccl_6/132-0162960-3098242",
+            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
             "genre": "Romance"
         }
     ]
