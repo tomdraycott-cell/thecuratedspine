@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B079BPK9LX",
-            "title": "Rescued by Qaiyaan (Galactic Pirate Brides Book 1)",
-            "author": "Tamsin Ley",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/918MTMDd0XL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Rescued-Qaiyaan-Galactic-Pirate-Brides-ebook/dp/B079BPK9LX/ref=zg_bs_g_158591011_d_sccl_2/146-0905533-1267946",
-            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
+            "asin": "B0B645ZC3M",
+            "title": "Hometown Space Pirate (Viraquin Voyage Book 1)",
+            "author": "C.G. Harris",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81OHzAtM55L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Hometown-Space-Pirate-Viraquin-Voyage-ebook/dp/B0B645ZC3M/ref=zg_bs_g_158591011_d_sccl_3/143-2764987-3382537",
+            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B01DSQN0EU",
-            "title": "Lone Star Cowboy League: The Founding Years Sampler: A Western Marriage of Convenience Romance",
-            "author": "Renee Ryan",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91eFp+A7tBL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/LIH-Cowboy-League-Founding-sampler-ebook/dp/B01DSQN0EU/ref=zg_bs_g_157056011_d_sccl_19/146-0905533-1267946",
-            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
+            "asin": "B0DZ22FGJW",
+            "title": "Gritty Enchantment: This Sh*t Ain't No Fairytale",
+            "author": "MoKisses",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71CUvoJuCHL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Gritty-Enchantment-This-Aint-Fairytale-ebook/dp/B0DZ22FGJW/ref=zg_bs_g_157056011_d_sccl_1/143-2764987-3382537",
+            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0CW1FYBHK",
-            "title": "The Little Sushi Chef (Knives & Flames Series Book 1)",
-            "author": "Ty Hutchinson",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71jh9M885GL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Little-Sushi-Hutchinson-Psychological-Thriller-ebook/dp/B0CW1FYBHK/ref=zg_bs_g_157028011_d_sccl_5/146-0905533-1267946",
-            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
+            "asin": "B0GN2PTDFY",
+            "title": "SIX HOURS TO LIVE an addictive British crime thriller full of twists (Detective Abigail Morton Book 1)",
+            "author": "CHARLIE GALLAGHER",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/814X3c1zXBL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/addictive-British-thriller-Abigail-Thrillers-ebook/dp/B0GN2PTDFY/ref=zg_bs_g_157028011_d_sccl_7/143-2764987-3382537",
+            "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B08R332NC9",
-            "title": "Beginnings of Love: A Contemporary Western Romance Boxset (Books 1 & 2)",
-            "author": "Erin Wright",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91eCIm2-VtL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Beginnings-Love-Contemporary-Western-Romance-ebook/dp/B08R332NC9/ref=zg_bs_g_158566011_d_sccl_5/146-0905533-1267946",
-            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
+            "asin": "B0FJ8QVVZV",
+            "title": "Til Dust Do Us Part (Hearts Bound By Dust Book 1)",
+            "author": "Catie O'Neill",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71jgcnYSiaL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Dust-Part-Hearts-Bound-Book-ebook/dp/B0FJ8QVVZV/ref=zg_bs_g_158566011_d_sccl_7/143-2764987-3382537",
+            "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
     ]
