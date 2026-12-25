@@ -1,38 +1,29 @@
 {
     "books": [
         {
-            "asin": "B0HGSNSGS3",
-            "title": "MARS: A Return Through Time (The Mars Trilogy Book 1)",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/815rKNzAvBL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/MARS-Return-Through-Time-Trilogy-ebook/dp/B0HGSNSGS3/ref=zg_bs_g_158591011_d_sccl_3/137-8373794-6221506",
-            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
-            "genre": "Science Fiction"
-        },
-        {
-            "asin": "B0CCJYFNTQ",
-            "title": "'Tis the Season: Variations on a Jane Austen Christmas",
-            "author": "Susan Adriani",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91EPMY0ba6L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Tis-Season-Variations-Austen-Christmas-ebook/dp/B0CCJYFNTQ/ref=zg_bs_g_157056011_d_sccl_3/137-8373794-6221506",
+            "asin": "B0DS99F6JV",
+            "title": "Forever Yours, Always Mine (Fire and Ice Collections Book 1)",
+            "author": "Tara Conrad",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81cFKSUR0lL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Forever-Yours-Always-Mine-Collections-ebook/dp/B0DS99F6JV/ref=zg_bs_g_157056011_d_sccl_4/140-8221683-2986037",
             "hook": "Step into another era with today's top-trending historical read.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0HS71DQTG",
-            "title": "The Ghost of Christmas Past Due: A Christmas Bookshop Cozy Mystery (The Chapter & Claus Mysteries Book 1)",
-            "author": "Sally Winters",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81qdXSZ3kfL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Ghost-Christmas-Past-Due-Mysteries-ebook/dp/B0HS71DQTG/ref=zg_bs_g_157028011_d_sccl_16/137-8373794-6221506",
+            "asin": "B09YRZK4G2",
+            "title": "Breach of Trust (The Madeline Dawkins Mystery Series Book 8)",
+            "author": "Cynthia Hamilton",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91H0Jw4KVkL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Breach-Trust-Madeline-Dawkins-Book-ebook/dp/B09YRZK4G2/ref=zg_bs_g_157028011_d_sccl_3/140-8221683-2986037",
             "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0G5L7KLT2",
-            "title": "Hope for the Holidays",
-            "author": "Daryl Wood Gerber",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81kDvnudBrL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Hope-Holidays-Daryl-Wood-Gerber-ebook/dp/B0G5L7KLT2/ref=zg_bs_g_158566011_d_sccl_11/137-8373794-6221506",
+            "asin": "B0GTFLYC22",
+            "title": "What a Charming Duke (The Marriage Managing Society Book 1)",
+            "author": "Eva Devon",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91WHZZnYlSL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/What-Charming-Marriage-Managing-Society-ebook/dp/B0GTFLYC22/ref=zg_bs_g_158566011_d_sccl_2/140-8221683-2986037",
             "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
             "genre": "Romance"
         }
