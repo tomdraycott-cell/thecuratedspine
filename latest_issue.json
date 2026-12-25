@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0DLK9Q335",
-            "title": "Wherever it Leads (Substrate Book 1)",
-            "author": "C.M. Swinney",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81CPk5o5ZAL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Wherever-Leads-Substrate-Book-1-ebook/dp/B0DLK9Q335/ref=zg_bs_g_158591011_d_sccl_1/134-4777160-6482517",
-            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
+            "asin": "B0HGSNSGS3",
+            "title": "MARS: A Return Through Time (The Mars Trilogy Book 1)",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/815rKNzAvBL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/MARS-Return-Through-Time-Trilogy-ebook/dp/B0HGSNSGS3/ref=zg_bs_g_158591011_d_sccl_3/137-8373794-6221506",
+            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0G2KHC6G6",
-            "title": "Menagerie: Stories",
-            "author": "Jacob Thomas Austin",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81lj39uZu6L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Menagerie-Stories-Jacob-Thomas-Austin-ebook/dp/B0G2KHC6G6/ref=zg_bs_g_157056011_d_sccl_17/134-4777160-6482517",
-            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
+            "asin": "B0CCJYFNTQ",
+            "title": "'Tis the Season: Variations on a Jane Austen Christmas",
+            "author": "Susan Adriani",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91EPMY0ba6L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Tis-Season-Variations-Austen-Christmas-ebook/dp/B0CCJYFNTQ/ref=zg_bs_g_157056011_d_sccl_3/137-8373794-6221506",
+            "hook": "Step into another era with today's top-trending historical read.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B06XY4ZBS5",
-            "title": "Purrfectly Deadly (The Mysteries of Max Book 2)",
-            "author": "Nic Saint",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91xBfVfAPnL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Purrfectly-Deadly-Mysteries-Max-Book-ebook/dp/B06XY4ZBS5/ref=zg_bs_g_157028011_d_sccl_4/134-4777160-6482517",
-            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
+            "asin": "B0HS71DQTG",
+            "title": "The Ghost of Christmas Past Due: A Christmas Bookshop Cozy Mystery (The Chapter & Claus Mysteries Book 1)",
+            "author": "Sally Winters",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81qdXSZ3kfL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Ghost-Christmas-Past-Due-Mysteries-ebook/dp/B0HS71DQTG/ref=zg_bs_g_157028011_d_sccl_16/137-8373794-6221506",
+            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0HLZ5148P",
-            "title": "A Tempting Offer: A Fake Dating Christmas Novella (MERGED)",
-            "author": "Maxine Henri",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81tp1+ZsrmL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Tempting-Offer-Dating-Christmas-Novella-ebook/dp/B0HLZ5148P/ref=zg_bs_g_158566011_d_sccl_9/134-4777160-6482517",
-            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
+            "asin": "B0G5L7KLT2",
+            "title": "Hope for the Holidays",
+            "author": "Daryl Wood Gerber",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81kDvnudBrL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Hope-Holidays-Daryl-Wood-Gerber-ebook/dp/B0G5L7KLT2/ref=zg_bs_g_158566011_d_sccl_11/137-8373794-6221506",
+            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
             "genre": "Romance"
         }
     ]
