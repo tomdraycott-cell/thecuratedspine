@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HVKX78H8",
-            "title": "The Sweatshop Robots",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71+vIEPZRdL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Sweatshop-Robots-Tobin-Hale-ebook/dp/B0HVKX78H8/ref=zg_bs_g_158591011_d_sccl_4/145-3932363-1299917",
-            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
+            "asin": "B0HN32BM1J",
+            "title": "The Prepper's Valley: An EMP Post Apocalypse Prepper Survival Thriller",
+            "author": "Robert J. Walker",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81h5jmYIrfL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Preppers-Valley-Apocalypse-Survival-Thriller-ebook/dp/B0HN32BM1J/ref=zg_bs_g_158591011_d_sccl_1/131-5940912-5116657",
+            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B009YP7HEY",
-            "title": "A Taste of Romance: Four Original Harlequin Novellas",
-            "author": "Michele Hauf",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71l5a4k+OJL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Taste-Romance-Original-Harlequin-Novellas-ebook/dp/B009YP7HEY/ref=zg_bs_g_157056011_d_sccl_19/145-3932363-1299917",
-            "hook": "Step into another era with today's top-trending historical read.",
+            "asin": "B0CW1D9V4G",
+            "title": "The Black Beacon Book of Ghosts",
+            "author": "Cameron Trost",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/61oGJ5UoFHL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Black-Beacon-Book-Ghosts-ebook/dp/B0CW1D9V4G/ref=zg_bs_g_157056011_d_sccl_13/131-5940912-5116657",
+            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0FYYZ2MBN",
-            "title": "The Poisoner's Last Breath: A dark fantasy romance (Deadly bargains with wicked gods Book 1)",
-            "author": "Deborah J. Martins",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81ksiBnpjnL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Poisoners-Last-Breath-fantasy-romance-ebook/dp/B0FYYZ2MBN/ref=zg_bs_g_157028011_d_sccl_10/145-3932363-1299917",
-            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
+            "asin": "B0HGC3DKFD",
+            "title": "Burning Clear: An atmospheric coming-of-age crime novel set on Chicago's South Side between 1964 and 1968 \u2014 inspired by true events.",
+            "author": "Tom Zimmerman",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81kYdT4TToL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Burning-Clear-atmospheric-coming-age-ebook/dp/B0HGC3DKFD/ref=zg_bs_g_157028011_d_sccl_5/131-5940912-5116657",
+            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0BPFBXNHM",
-            "title": "Claimed by the Winter Realm",
-            "author": "Aidy Award",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/911qIxwbENL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Claimed-Winter-Realm-Realms-collection-ebook/dp/B0BPFBXNHM/ref=zg_bs_g_158566011_d_sccl_12/145-3932363-1299917",
-            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
+            "asin": "B0H7T7WM26",
+            "title": "His Beautiful Game: A Flashy Club Captain, Forced Proximity, Childhood Crush Romance (Lanark Soccer Club Book 1)",
+            "author": "Peyton Lux",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71h6NRpFTGL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/His-Beautiful-Game-Proximity-Childhood-ebook/dp/B0H7T7WM26/ref=zg_bs_g_158566011_d_sccl_4/131-5940912-5116657",
+            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
     ]
