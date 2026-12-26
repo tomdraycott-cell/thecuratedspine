@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HMKQZVV2",
-            "title": "NOVALAND",
-            "author": "Anna Shnaidman",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71FPMVMbAML._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/NOVALAND-Anna-Shnaidman-ebook/dp/B0HMKQZVV2/ref=zg_bs_g_158591011_d_sccl_1/131-7744416-4024465",
-            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
+            "asin": "B0HVKX78H8",
+            "title": "The Sweatshop Robots",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71+vIEPZRdL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Sweatshop-Robots-Tobin-Hale-ebook/dp/B0HVKX78H8/ref=zg_bs_g_158591011_d_sccl_4/145-3932363-1299917",
+            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0B366NPNB",
-            "title": "Gathering Darkness: A Collection of Short Horror Stories (Whispers From the Abyss)",
-            "author": "Chris Allinotte",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81rs4fiMtSL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Gathering-Darkness-Collection-Stories-Nightmares-ebook/dp/B0B366NPNB/ref=zg_bs_g_157056011_d_sccl_11/131-7744416-4024465",
-            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
+            "asin": "B009YP7HEY",
+            "title": "A Taste of Romance: Four Original Harlequin Novellas",
+            "author": "Michele Hauf",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71l5a4k+OJL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Taste-Romance-Original-Harlequin-Novellas-ebook/dp/B009YP7HEY/ref=zg_bs_g_157056011_d_sccl_19/145-3932363-1299917",
+            "hook": "Step into another era with today's top-trending historical read.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0855R4W47",
-            "title": "The Cain File (The Agency Series Book 1)",
-            "author": "Max Tomlinson",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81pQFH4wb3L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Cain-File-Agency-Book-ebook/dp/B0855R4W47/ref=zg_bs_g_157028011_d_sccl_5/131-7744416-4024465",
-            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
+            "asin": "B0FYYZ2MBN",
+            "title": "The Poisoner's Last Breath: A dark fantasy romance (Deadly bargains with wicked gods Book 1)",
+            "author": "Deborah J. Martins",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81ksiBnpjnL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Poisoners-Last-Breath-fantasy-romance-ebook/dp/B0FYYZ2MBN/ref=zg_bs_g_157028011_d_sccl_10/145-3932363-1299917",
+            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0BNQVR3TL",
-            "title": "CHRISTMAS CHILD a spellbinding Victorian saga (Historical London Sagas)",
-            "author": "CAROL RIVERS",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/919jqd8wKjL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/CHRISTMAS-spellbinding-Victorian-Historical-London-ebook/dp/B0BNQVR3TL/ref=zg_bs_g_158566011_d_sccl_3/131-7744416-4024465",
-            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
+            "asin": "B0BPFBXNHM",
+            "title": "Claimed by the Winter Realm",
+            "author": "Aidy Award",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/911qIxwbENL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Claimed-Winter-Realm-Realms-collection-ebook/dp/B0BPFBXNHM/ref=zg_bs_g_158566011_d_sccl_12/145-3932363-1299917",
+            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
             "genre": "Romance"
         }
     ]
