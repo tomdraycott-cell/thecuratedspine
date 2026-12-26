@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B0HP4J79XQ",
-            "title": "Fermi's Requiem",
-            "author": "Joel Sassone",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91-xQMlI09L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Fermis-Requiem-Joel-Sassone-ebook/dp/B0HP4J79XQ/ref=zg_bs_g_158591011_d_sccl_1/146-5629999-8308059",
+            "asin": "B0HNHYLN9S",
+            "title": "The Favorite",
+            "author": "Martin F. Downs",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/9132KX09qwL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Favorite-Martin-F-Downs-ebook/dp/B0HNHYLN9S/ref=zg_bs_g_158591011_d_sccl_2/143-6414061-0460312",
             "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B00SM08YLM",
-            "title": "Club Luxe Box Set (Books 1-3) (Billionaires Underground)",
-            "author": "Olivia Noble",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81I6iIK7-EL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Club-Luxe-Box-Set-Books-ebook/dp/B00SM08YLM/ref=zg_bs_g_157056011_d_sccl_9/146-5629999-8308059",
+            "asin": "B08Y82GWSV",
+            "title": "Tales From The Dark Library: A horror anthology",
+            "author": "Simon Cluett",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71V8VqlDSoL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Tales-Dark-Library-horror-anthology-ebook/dp/B08Y82GWSV/ref=zg_bs_g_157056011_d_sccl_14/143-6414061-0460312",
             "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0HVTHXJTT",
-            "title": "Apparently, it\u2019s called a One-Night Stand: A Romantic Comedy",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71OKXfPEKwL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Apparently-its-called-One-Night-Stand-ebook/dp/B0HVTHXJTT/ref=zg_bs_g_157028011_d_sccl_1/146-5629999-8308059",
+            "asin": "B0HLY8JWMP",
+            "title": "Defying the Earl (Heart & Soul Book 1)",
+            "author": "Erica Ridley",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/810sk10+6TL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Defying-Earl-Heart-Soul-Book-ebook/dp/B0HLY8JWMP/ref=zg_bs_g_157028011_d_sccl_3/143-6414061-0460312",
             "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B00O0BV752",
-            "title": "Incarcerated: Letters from Inmate 92510 (A Future Worth Fight For Book 1)",
-            "author": "Inger Iversen",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/815DZ9P+SUL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Incarcerated-Letters-Inmate-92510-Future-ebook/dp/B00O0BV752/ref=zg_bs_g_158566011_d_sccl_2/146-5629999-8308059",
+            "asin": "B0HG9T4YYY",
+            "title": "Forbidden Second Chance: A Forced Proximity Ex-Navy SEAL Romance (Hostile Waters)",
+            "author": "Sloane Cutter",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81yUIj5xIyL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Forbidden-Second-Chance-Proximity-Ex-Navy-ebook/dp/B0HG9T4YYY/ref=zg_bs_g_158566011_d_sccl_5/143-6414061-0460312",
             "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
