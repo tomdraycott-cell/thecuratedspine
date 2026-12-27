@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B0HNHYLN9S",
-            "title": "The Favorite",
-            "author": "Martin F. Downs",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/9132KX09qwL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Favorite-Martin-F-Downs-ebook/dp/B0HNHYLN9S/ref=zg_bs_g_158591011_d_sccl_2/143-6414061-0460312",
+            "asin": "B0C1CVHL4S",
+            "title": "Claimed by the Barbarian Warlords: A Sci-Fi Omegaverse Reverse Harem Romance (Stolen Planet Book 1)",
+            "author": "Charmaine Ross",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81Gfc8xT-ZL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Claimed-Barbarian-Warlords-Stolen-Planet-ebook/dp/B0C1CVHL4S/ref=zg_bs_g_158591011_d_sccl_3/139-1640874-4507050",
             "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B08Y82GWSV",
-            "title": "Tales From The Dark Library: A horror anthology",
-            "author": "Simon Cluett",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71V8VqlDSoL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Tales-Dark-Library-horror-anthology-ebook/dp/B08Y82GWSV/ref=zg_bs_g_157056011_d_sccl_14/143-6414061-0460312",
+            "asin": "B0HWNV7PBK",
+            "title": "Love, Lies & Lyrics: The Soundtrack of Secrets (Press Play Book 1)",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81S5GPAeaAL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Love-Lies-Lyrics-Soundtrack-Secrets-ebook/dp/B0HWNV7PBK/ref=zg_bs_g_157056011_d_sccl_10/139-1640874-4507050",
             "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0HLY8JWMP",
-            "title": "Defying the Earl (Heart & Soul Book 1)",
-            "author": "Erica Ridley",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/810sk10+6TL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Defying-Earl-Heart-Soul-Book-ebook/dp/B0HLY8JWMP/ref=zg_bs_g_157028011_d_sccl_3/143-6414061-0460312",
+            "asin": "B0D2RSD6M5",
+            "title": "The Perfect Nurse: A totally addictive and unputdownable psychological thriller",
+            "author": "Daniel Hurst",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71dC+vH-AGL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Perfect-Nurse-addictive-unputdownable-psychological-ebook/dp/B0D2RSD6M5/ref=zg_bs_g_157028011_d_sccl_2/139-1640874-4507050",
             "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0HG9T4YYY",
-            "title": "Forbidden Second Chance: A Forced Proximity Ex-Navy SEAL Romance (Hostile Waters)",
-            "author": "Sloane Cutter",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81yUIj5xIyL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Forbidden-Second-Chance-Proximity-Ex-Navy-ebook/dp/B0HG9T4YYY/ref=zg_bs_g_158566011_d_sccl_5/143-6414061-0460312",
+            "asin": "B0GF8YFVXV",
+            "title": "Crossed Signals: A Best Friends To Lovers, Baseball Romance (Vancouver Havoc series Book 1)",
+            "author": "Hannah Cowan",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91PDZKiTCQL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Crossed-Signals-Friends-Baseball-Vancouver-ebook/dp/B0GF8YFVXV/ref=zg_bs_g_158566011_d_sccl_6/139-1640874-4507050",
             "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
