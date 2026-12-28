@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HXX876D1",
-            "title": "No Power Left: An EMP Post Apocalypse Prepper Survival Thriller Boxset",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81CnNNg9K+L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/dp/B0HXX876D1/ref=zg_bs_g_158591011_d_sccl_3/132-1524903-7186168",
-            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
+            "asin": "B0H46DG4SC",
+            "title": "STORIES OF FIRST CONTACT: Humanity\u2019s Encounters with Alien Intelligence",
+            "author": "Sini\u0161a Komlen",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81s6+w63s3L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/STORIES-FIRST-CONTACT-Encounters-Intelligence-ebook/dp/B0H46DG4SC/ref=zg_bs_g_158591011_d_sccl_5/142-3153458-7523613",
+            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B08HWX9664",
-            "title": "The Philip K. Dick Collection",
-            "author": "Philip K. Dick",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71JWH3MzKVL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Philip-K-Dick-Collection-ebook/dp/B08HWX9664/ref=zg_bs_g_157056011_d_sccl_4/132-1524903-7186168",
-            "hook": "Step into another era with today's top-trending historical read.",
+            "asin": "B07443TX1Q",
+            "title": "Kit: A Hockey Novella (Players Book 7)",
+            "author": "Stella Marie Alden",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91kDmUD4OZL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Kit-Hockey-Novella-Players-Book-ebook/dp/B07443TX1Q/ref=zg_bs_g_157056011_d_sccl_5/142-3153458-7523613",
+            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0FX4MGJ6C",
-            "title": "Stealth Force (A Cole Hunter Action Thriller\u2014Book 1)",
-            "author": "Jack Mars",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81iuLExYbhL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Stealth-Force-Hunter-Action-Thriller-Book-ebook/dp/B0FX4MGJ6C/ref=zg_bs_g_157028011_d_sccl_1/132-1524903-7186168",
-            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
+            "asin": "B0FCRQ6Z22",
+            "title": "Death at Balsam Bay (A Tilly Lafleur Mystery Book 1)",
+            "author": "Maisie Graves",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81gV7L9Tb2L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Death-Balsam-Tilly-Lafleur-Mystery-ebook/dp/B0FCRQ6Z22/ref=zg_bs_g_157028011_d_sccl_3/142-3153458-7523613",
+            "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0CR1N7YGX",
-            "title": "Fragile Sanctuary (Sparrow Falls Book 1)",
-            "author": "Catherine Cowles",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81GwowEF3RL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Fragile-Sanctuary-Sparrow-Falls-Book-ebook/dp/B0CR1N7YGX/ref=zg_bs_g_158566011_d_sccl_1/132-1524903-7186168",
-            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
+            "asin": "B0HPT8557D",
+            "title": "Dating for Cover: A Fake-Dating Christian Romantic Suspense (Welcome to Sweetgum Book 1)",
+            "author": "Magnolia Whitley",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/915uTwCxV5L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Dating-Cover-Fake-Dating-Christian-Romantic-ebook/dp/B0HPT8557D/ref=zg_bs_g_158566011_d_sccl_2/142-3153458-7523613",
+            "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
     ]
