@@ -1,3 +1,40 @@
 {
-    "books": []
+    "books": [
+        {
+            "asin": "B07CLH5TCJ",
+            "title": "Earth - Last Sanctuary (Definitive Edition) (Universe in Flames Book 1)",
+            "author": "Christian Kallias",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/A1m13dVMuSL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Earth-Sanctuary-Definitive-Universe-Flames-ebook/dp/B07CLH5TCJ/ref=zg_bs_g_158591011_d_sccl_1/140-1552213-1058816",
+            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
+            "genre": "Science Fiction"
+        },
+        {
+            "asin": "B0CWW5JRKY",
+            "title": "Time to Scream : A Collection of Twenty Five Horror Snacks (The Horror Snack Buffet Book 1)",
+            "author": "Sean P. Gibson",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/41sHQ+qdA-L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Time-Scream-Collection-Twenty-Horror-ebook/dp/B0CWW5JRKY/ref=zg_bs_g_157056011_d_sccl_14/140-1552213-1058816",
+            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
+            "genre": "Historical Fiction"
+        },
+        {
+            "asin": "B0HSLTPLN1",
+            "title": "Wake of the Fall",
+            "author": "J. Thederahn",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71FVgu5LxPL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Wake-Fall-J-Thederahn-ebook/dp/B0HSLTPLN1/ref=zg_bs_g_157028011_d_sccl_1/140-1552213-1058816",
+            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
+            "genre": "Literary Fiction"
+        },
+        {
+            "asin": "B0D6M4J5H7",
+            "title": "When the Fairytale Crumbled: An emotional story of Love and Impossible Choices (LOVE BEYOND THE FAIRYTALE Book 1)",
+            "author": "Madison Sheldon",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81MEbGGFlEL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/When-Fairytale-Crumbled-Heartfelt-FAIRYTALE-ebook/dp/B0D6M4J5H7/ref=zg_bs_g_158566011_d_sccl_2/140-1552213-1058816",
+            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
+            "genre": "Romance"
+        }
+    ]
 }
