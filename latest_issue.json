@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B00FKKWQXY",
-            "title": "Planet Urth (Book 1) (Planet Urth Series)",
-            "author": "Jennifer Martucci",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91-Dn1bsH3L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Planet-Urth-Book-ebook/dp/B00FKKWQXY/ref=zg_bs_g_158591011_d_sccl_2/146-1917167-1275520",
-            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
+            "asin": "B0DCPBZRMG",
+            "title": "Taken (Lost Town Book One)",
+            "author": "Nathan Hystad",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81Ot6jDGvzL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Taken-Lost-Town-Book-One-ebook/dp/B0DCPBZRMG/ref=zg_bs_g_158591011_d_sccl_1/140-0524982-8388416",
+            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0HX7LGKQ2",
-            "title": "Slipping Into Darkness",
+            "asin": "B0HX1GW3L8",
+            "title": "3-Minute Cozy Mysteries: Book 4: 40 Winter & Fireside Detective Case Files with Clickable Step-by-Step Solutions",
             "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81IW5pO1g4L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Slipping-Into-Darkness-Linda-Vanek-ebook/dp/B0HX7LGKQ2/ref=zg_bs_g_157056011_d_sccl_15/146-1917167-1275520",
-            "hook": "Step into another era with today's top-trending historical read.",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81SI1aD12oL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/3-Minute-Cozy-Mysteries-Step-Step-ebook/dp/B0HX1GW3L8/ref=zg_bs_g_157056011_d_sccl_4/140-0524982-8388416",
+            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0D3RY3W24",
-            "title": "Blinded by Sin (Touch of Evil Book 12)",
-            "author": "Kennedy Layne",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81dRuib7izL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Blinded-Sin-Touch-Evil-Book-ebook/dp/B0D3RY3W24/ref=zg_bs_g_157028011_d_sccl_2/146-1917167-1275520",
-            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
+            "asin": "B0G5BQRDQD",
+            "title": "Reckless Love: Tucker Billionaires",
+            "author": "W. Million",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81MikVcoWVL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Reckless-Love-Billionaires-W-Million-ebook/dp/B0G5BQRDQD/ref=zg_bs_g_157028011_d_sccl_3/140-0524982-8388416",
+            "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0CW34Q3VR",
-            "title": "Healing of the Heart: A Shumard Oak Bend Novel (Discerning God\u2019s Best Book 4)",
-            "author": "Heidi Gray McGill",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81Jmw4j37FL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Healing-Heart-Shumard-Novel-Discerning-ebook/dp/B0CW34Q3VR/ref=zg_bs_g_158566011_d_sccl_3/146-1917167-1275520",
-            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
+            "asin": "B0FLX71KBN",
+            "title": "Pucking the Boss's Daughter: A Forbidden Steamy Hockey Age Gap Romance (Boston Titans Hockey - Book 1) (Boston Titans Hockey Series)",
+            "author": "Fallon Ashby",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81pGY7KERYL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Pucking-Bosss-Daughter-Forbidden-Romance-ebook/dp/B0FLX71KBN/ref=zg_bs_g_158566011_d_sccl_4/140-0524982-8388416",
+            "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
     ]
