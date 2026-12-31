@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B01H9DSYTO",
-            "title": "Earth Alone (Earthrise Book 1)",
-            "author": "Daniel Arenson",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/919HIJ-ScdL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Earth-Alone-Earthrise-Book-1-ebook/dp/B01H9DSYTO/ref=zg_bs_g_158591011_d_sccl_3/142-3695078-6548650",
+            "asin": "B0DGQW3BFJ",
+            "title": "Shelter (Lost Town Book Two)",
+            "author": "Nathan Hystad",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81ypBmKDhiL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Shelter-Lost-Town-Book-Two-ebook/dp/B0DGQW3BFJ/ref=zg_bs_g_158591011_d_sccl_9/137-3387115-1534863",
             "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0HWYFCP77",
-            "title": "3-Minute Cozy Mysteries: Book 3: 40 Manor, Train & Tea-Room Detective Case Files with Clickable Step-by-Step Solutions",
+            "asin": "B0HTSPT63Y",
+            "title": "3-Minute Cozy Mysteries: Book 2: 40 Seaside & Village Detective Case Files with Clickable Step-by-Step Solutions",
             "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81MQV63nkFL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/3-Minute-Cozy-Mysteries-Step-Step-ebook/dp/B0HWYFCP77/ref=zg_bs_g_157056011_d_sccl_5/142-3695078-6548650",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81ppZACYKLL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/3-Minute-Cozy-Mysteries-Step-Step-ebook/dp/B0HTSPT63Y/ref=zg_bs_g_157056011_d_sccl_6/137-3387115-1534863",
             "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0BRT6Z6T2",
-            "title": "In His Blood (An Eve Hope FBI Suspense Thriller\u2014Book 1)",
-            "author": "Kate Bold",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71IkMAHspuL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/His-Blood-Hope-Suspense-Thriller-Book-ebook/dp/B0BRT6Z6T2/ref=zg_bs_g_157028011_d_sccl_7/142-3695078-6548650",
+            "asin": "B0G4WM424Z",
+            "title": "Marmalade's First Murder: A Jailhouse Cat Cozy Mystery (Jailhouse Cat Cozy Mysteries Book 1)",
+            "author": "R.E. Merrill",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81BscLyrqcL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Marmalades-First-Murder-Jailhouse-Mysteries-ebook/dp/B0G4WM424Z/ref=zg_bs_g_157028011_d_sccl_1/137-3387115-1534863",
             "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0DSV29DZK",
-            "title": "Loving A Vampire Is Total Chaos: A Paranormal Dark Rom-Com",
-            "author": "Aura Hayes",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81tOKEJKGaL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Loving-Vampire-Total-Chaos-Paranormal-ebook/dp/B0DSV29DZK/ref=zg_bs_g_158566011_d_sccl_6/142-3695078-6548650",
+            "asin": "B0FQCJT2FQ",
+            "title": "The Salinger Brothers Books 1 - 3 Collection (The Salinger Brothers Collection)",
+            "author": "Carrie Elks",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81NOktNJVyL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Salinger-Brothers-Books-Collection-ebook/dp/B0FQCJT2FQ/ref=zg_bs_g_158566011_d_sccl_1/137-3387115-1534863",
             "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
