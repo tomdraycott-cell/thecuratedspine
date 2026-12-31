@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0DGQW3BFJ",
-            "title": "Shelter (Lost Town Book Two)",
-            "author": "Nathan Hystad",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81ypBmKDhiL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Shelter-Lost-Town-Book-Two-ebook/dp/B0DGQW3BFJ/ref=zg_bs_g_158591011_d_sccl_9/137-3387115-1534863",
-            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
+            "asin": "B07H78L8X4",
+            "title": "Invasion of the Frorees (The SPOOK & GOON Space Adventures Book 1)",
+            "author": "Chad V. Holtkamp",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81VOjVTb6BL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Invasion-Frorees-Earth-SPOOK-Adventures-ebook/dp/B07H78L8X4/ref=zg_bs_g_158591011_d_sccl_4/143-6727275-2305630",
+            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0HTSPT63Y",
-            "title": "3-Minute Cozy Mysteries: Book 2: 40 Seaside & Village Detective Case Files with Clickable Step-by-Step Solutions",
+            "asin": "B0HX85MRD6",
+            "title": "3-Minute Cozy Mysteries: Book 5: 40 Country Garden, Caf\u00e9 & Bookshop Detective Case Files with Clickable Step-by-Step Solution",
             "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81ppZACYKLL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/3-Minute-Cozy-Mysteries-Step-Step-ebook/dp/B0HTSPT63Y/ref=zg_bs_g_157056011_d_sccl_6/137-3387115-1534863",
-            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81rhlvfcr6L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/3-Minute-Cozy-Mysteries-Step-Step-ebook/dp/B0HX85MRD6/ref=zg_bs_g_157056011_d_sccl_4/143-6727275-2305630",
+            "hook": "Step into another era with today's top-trending historical read.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0G4WM424Z",
-            "title": "Marmalade's First Murder: A Jailhouse Cat Cozy Mystery (Jailhouse Cat Cozy Mysteries Book 1)",
-            "author": "R.E. Merrill",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81BscLyrqcL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Marmalades-First-Murder-Jailhouse-Mysteries-ebook/dp/B0G4WM424Z/ref=zg_bs_g_157028011_d_sccl_1/137-3387115-1534863",
-            "hook": "A resonant, character-driven novel making waves on the charts today.",
+            "asin": "B0FFMYR7P6",
+            "title": "Galahad - A Knight's Vow: A Billionaire Marriage of Convenience Contemporary Romance (The Knight Legacy Book 1)",
+            "author": "Kelly Thomas",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81rtWrVpfZL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Galahad-Billionaire-Marriage-Convenience-Contemporary-ebook/dp/B0FFMYR7P6/ref=zg_bs_g_157028011_d_sccl_3/143-6727275-2305630",
+            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0FQCJT2FQ",
-            "title": "The Salinger Brothers Books 1 - 3 Collection (The Salinger Brothers Collection)",
-            "author": "Carrie Elks",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81NOktNJVyL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Salinger-Brothers-Books-Collection-ebook/dp/B0FQCJT2FQ/ref=zg_bs_g_158566011_d_sccl_1/137-3387115-1534863",
-            "hook": "Sparks fly in this chart-topping romance pick.",
+            "asin": "B07YR5HP2W",
+            "title": "The Devil You Know (Quentin Security Series Book 2)",
+            "author": "Morgan James",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71Ov8l4l1YL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Devil-Know-Quentin-Security-Book-ebook/dp/B07YR5HP2W/ref=zg_bs_g_158566011_d_sccl_3/143-6727275-2305630",
+            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
             "genre": "Romance"
         }
     ]
