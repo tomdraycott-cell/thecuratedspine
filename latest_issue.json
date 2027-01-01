@@ -1,38 +1,38 @@
 {
     "books": [
         {
-            "asin": "B07H78L8X4",
-            "title": "Invasion of the Frorees (The SPOOK & GOON Space Adventures Book 1)",
-            "author": "Chad V. Holtkamp",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81VOjVTb6BL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Invasion-Frorees-Earth-SPOOK-Adventures-ebook/dp/B07H78L8X4/ref=zg_bs_g_158591011_d_sccl_4/143-6727275-2305630",
+            "asin": "B0H2RK45P7",
+            "title": "Thank You for Your Patience (Be Kind Book 1)",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71x2bc-iTQL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Thank-Your-Patience-Kind-Book-ebook/dp/B0H2RK45P7/ref=zg_bs_g_158591011_d_sccl_6/142-8307668-0433443",
             "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0HX85MRD6",
-            "title": "3-Minute Cozy Mysteries: Book 5: 40 Country Garden, Caf\u00e9 & Bookshop Detective Case Files with Clickable Step-by-Step Solution",
+            "asin": "B0HX377FC8",
+            "title": "The King Who Had No Crown: A Dark Fantasy Novella of Royal Succession and Palace Intrigue \u2014 Fully Illustrated (The Crown Reme",
             "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81rhlvfcr6L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/3-Minute-Cozy-Mysteries-Step-Step-ebook/dp/B0HX85MRD6/ref=zg_bs_g_157056011_d_sccl_4/143-6727275-2305630",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91igHbt+2pL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/King-Who-Had-Crown-Illustrated-ebook/dp/B0HX377FC8/ref=zg_bs_g_157056011_d_sccl_11/142-8307668-0433443",
             "hook": "Step into another era with today's top-trending historical read.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0FFMYR7P6",
-            "title": "Galahad - A Knight's Vow: A Billionaire Marriage of Convenience Contemporary Romance (The Knight Legacy Book 1)",
-            "author": "Kelly Thomas",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81rtWrVpfZL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Galahad-Billionaire-Marriage-Convenience-Contemporary-ebook/dp/B0FFMYR7P6/ref=zg_bs_g_157028011_d_sccl_3/143-6727275-2305630",
+            "asin": "B00R1GE9MQ",
+            "title": "Caught Up In You (The Caught Up Series Book 1)",
+            "author": "Colee Firman",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81eDx1ARqdL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Caught-Up-You-Novel-Book-ebook/dp/B00R1GE9MQ/ref=zg_bs_g_157028011_d_sccl_6/142-8307668-0433443",
             "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B07YR5HP2W",
-            "title": "The Devil You Know (Quentin Security Series Book 2)",
-            "author": "Morgan James",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71Ov8l4l1YL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Devil-Know-Quentin-Security-Book-ebook/dp/B07YR5HP2W/ref=zg_bs_g_158566011_d_sccl_3/143-6727275-2305630",
+            "asin": "B0B1KVSRCL",
+            "title": "Reluctantly Yours: A steamy, enemies to lovers, fake dating romantic comedy (Unexpectedly in Love Book 1)",
+            "author": "Erin Hawkins",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/71O19p+5S6L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Reluctantly-Yours-steamy-enemies-romantic-ebook/dp/B0B1KVSRCL/ref=zg_bs_g_158566011_d_sccl_8/142-8307668-0433443",
             "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
             "genre": "Romance"
         }
