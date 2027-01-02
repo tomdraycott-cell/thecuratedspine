@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HR493JKS",
-            "title": "One-Off: A Zero-Day Souls Short Story",
-            "author": "Alex Andre",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81OqT8Eud-L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/One-Off-Zero-Day-Souls-Short-Story-ebook/dp/B0HR493JKS/ref=zg_bs_g_158591011_d_sccl_5/142-4859215-4271966",
-            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
+            "asin": "B01CRFG2ZM",
+            "title": "The Forever Life (The Forever Series Book 1)",
+            "author": "Craig Robertson",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81McNwJuetL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Forever-Life-Book-ebook/dp/B01CRFG2ZM/ref=zg_bs_g_158591011_d_sccl_1/141-2350637-4089656",
+            "hook": "A high-stakes speculative journey into the unknown\u2014free for your Kindle today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0B5JSCGT4",
-            "title": "If Hell is What You Want: A Collection of Short Horror Stories (Tales from the Void)",
-            "author": "Rafael Marmol",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81je06Ks71L._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Hell-What-You-Want-Collection-ebook/dp/B0B5JSCGT4/ref=zg_bs_g_157056011_d_sccl_19/142-4859215-4271966",
-            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
+            "asin": "B0HXY8ZLK1",
+            "title": "Clean Jokes and Funny Stories for Seniors: A Large Print Collection of Gentle Humor",
+            "author": "Indie Author",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91mlDZKQKSL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Clean-Jokes-Funny-Stories-Seniors-ebook/dp/B0HXY8ZLK1/ref=zg_bs_g_157056011_d_sccl_19/141-2350637-4089656",
+            "hook": "A sweeping historical tale steeped in atmosphere and intrigue.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B0838J8GN6",
-            "title": "One Last Child (Tallman's Valley Detectives Book 1)",
-            "author": "Anni Taylor",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81P-LVs1RPL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Last-Child-Tallmans-Valley-Detectives-ebook/dp/B0838J8GN6/ref=zg_bs_g_157028011_d_sccl_10/142-4859215-4271966",
-            "hook": "A resonant, character-driven novel making waves on the charts today.",
+            "asin": "B0HHTMPWF3",
+            "title": "Through Salt and Fog (Driftwood Harbor Bookshop Mysteries Book 4)",
+            "author": "Veronica Mixon",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81sFbQwy-lL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Through-Driftwood-Harbor-Bookshop-Mysteries-ebook/dp/B0HHTMPWF3/ref=zg_bs_g_157028011_d_sccl_1/141-2350637-4089656",
+            "hook": "Thought-provoking fiction crafted for readers who linger over every page.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0B89XDRRL",
-            "title": "Ruin: A Dark Reverse Harem MC Romance (Red Ridge Sinners MC Book 1)",
-            "author": "Caitlyn Dare",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/812HvS97qkL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Ruin-Dark-Romance-Ridge-Sinners-ebook/dp/B0B89XDRRL/ref=zg_bs_g_158566011_d_sccl_8/142-4859215-4271966",
-            "hook": "Sparks fly in this chart-topping romance pick.",
+            "asin": "B0768SBL7B",
+            "title": "Unloved, a love story",
+            "author": "Katy Regnery",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/91A2HKh0pVL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Unloved-love-story-Katy-Regnery-ebook/dp/B0768SBL7B/ref=zg_bs_g_158566011_d_sccl_2/141-2350637-4089656",
+            "hook": "Undeniable chemistry and heartfelt tension in today's featured romance.",
             "genre": "Romance"
         }
     ]
