@@ -1,39 +1,39 @@
 {
     "books": [
         {
-            "asin": "B0HS2M7HY4",
-            "title": "The Last Civil Servant",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71Chd05FRQL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Last-Civil-Servant-Long-Bow-ebook/dp/B0HS2M7HY4/ref=zg_bs_g_158591011_d_sccl_2/136-3258858-5329264",
-            "hook": "Bold world-building and propulsive sci-fi tension, currently free to download.",
+            "asin": "B0HR493JKS",
+            "title": "One-Off: A Zero-Day Souls Short Story",
+            "author": "Alex Andre",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81OqT8Eud-L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/One-Off-Zero-Day-Souls-Short-Story-ebook/dp/B0HR493JKS/ref=zg_bs_g_158591011_d_sccl_5/142-4859215-4271966",
+            "hook": "An immersive futuristic escape climbing the Kindle charts today.",
             "genre": "Science Fiction"
         },
         {
-            "asin": "B0HTLWS29T",
-            "title": "Five Cozy Murders Before New Year: Short New Year Mysteries to Read One a Day",
-            "author": "Indie Author",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/81jBY6N+ZfL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Five-Cozy-Murders-Before-Year-ebook/dp/B0HTLWS29T/ref=zg_bs_g_157056011_d_sccl_15/136-3258858-5329264",
-            "hook": "Step into another era with today's top-trending historical read.",
+            "asin": "B0B5JSCGT4",
+            "title": "If Hell is What You Want: A Collection of Short Horror Stories (Tales from the Void)",
+            "author": "Rafael Marmol",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81je06Ks71L._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Hell-What-You-Want-Collection-ebook/dp/B0B5JSCGT4/ref=zg_bs_g_157056011_d_sccl_19/142-4859215-4271966",
+            "hook": "Rich period detail and unforgettable characters bring the past vividly to life.",
             "genre": "Historical Fiction"
         },
         {
-            "asin": "B08BZWGH79",
-            "title": "The Crucible of Steele: A Thriller (Georgia Steele Thrillers Book 1)",
-            "author": "L M Whitaker",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/91Apu-ZDLyL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Crucible-Steele-Thriller-L-Whitaker-ebook/dp/B08BZWGH79/ref=zg_bs_g_157028011_d_sccl_3/136-3258858-5329264",
-            "hook": "Sharp prose and deeply human storytelling in today's standout literary pick.",
+            "asin": "B0838J8GN6",
+            "title": "One Last Child (Tallman's Valley Detectives Book 1)",
+            "author": "Anni Taylor",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/81P-LVs1RPL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Last-Child-Tallmans-Valley-Detectives-ebook/dp/B0838J8GN6/ref=zg_bs_g_157028011_d_sccl_10/142-4859215-4271966",
+            "hook": "A resonant, character-driven novel making waves on the charts today.",
             "genre": "Literary Fiction"
         },
         {
-            "asin": "B0CTGJLX3M",
-            "title": "It's All About Cowboys: Six sweet cowboy romances (Cowboy Crossing Romances sets Book 1)",
-            "author": "Alexa Verde",
-            "cover": "https://images-na.ssl-images-amazon.com/images/I/71VmE0xFqoL._SL1000_.jpg",
-            "amazon_url": "https://www.amazon.com/Its-All-About-Cowboys-romances-ebook/dp/B0CTGJLX3M/ref=zg_bs_g_158566011_d_sccl_3/136-3258858-5329264",
-            "hook": "A swoon-worthy, emotionally charged read\u2014free for your Kindle today.",
+            "asin": "B0B89XDRRL",
+            "title": "Ruin: A Dark Reverse Harem MC Romance (Red Ridge Sinners MC Book 1)",
+            "author": "Caitlyn Dare",
+            "cover": "https://images-na.ssl-images-amazon.com/images/I/812HvS97qkL._SL1000_.jpg",
+            "amazon_url": "https://www.amazon.com/Ruin-Dark-Romance-Ridge-Sinners-ebook/dp/B0B89XDRRL/ref=zg_bs_g_158566011_d_sccl_8/142-4859215-4271966",
+            "hook": "Sparks fly in this chart-topping romance pick.",
             "genre": "Romance"
         }
     ]
